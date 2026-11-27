@@ -3,7 +3,8 @@
 //   creative  one of the real ad creatives in public/ads that matches the vertical, framed as a
 //             post in a feed. Never a result, a number or a caption attached to it.
 //   intake    the vertical's own pathway (vertical-playbooks.ts) as an intake on a phone, first
-//             stage done, the second in progress: each stage in the playbook's words.
+//             stage done, the second in progress, the third next (three stages, two lines each, so
+//             nothing runs under the chip below the phone): each stage in the playbook's words.
 //   booking   a month calendar with one consult picked, under a phrase the playbook uses.
 import Icon from './Icon.astro';
 import { cap } from './plan';
@@ -39,7 +40,7 @@ const picked = 15;
         <span class="ix-intake-bar"><i style="--p:.38"></i></span>
         <span class="ix-intake-sk"><i></i><i></i></span>
         <ol>
-          {stages.map((s, i) => (
+          {stages.slice(0, 3).map((s, i) => (
             <li class:list={[i === 0 && 'is-done', i === 1 && 'is-now']} style={`--i:${i}`}>
               <span class="ix-intake-mk">{i === 0 ? <Icon name="check" /> : <b>{i + 1}</b>}</span>
               <span class="ix-intake-t">{cap(s)}</span>
