@@ -21,8 +21,7 @@ export const FAMILY_LINKS = [
   { id: 'ecommerce', tab: 'Ecommerce', dot: '#66d2df', href: `${FAMILY_SITE}/ecommerce/` },
   { id: 'tech', tab: 'SaaS & Apps', dot: '#a78bfa', href: `${FAMILY_SITE}/tech/` },
   { id: 'health', tab: 'Health', dot: '#4d8dff', href: '/' },
-  // Automation is held off for now (HELD_SECTIONS in adboost-media's src/lib/gate.mjs); branch
-  // feat/automation-section adds its tab back: { id: 'automation', tab: 'Automation', dot: '#22c55e', href: `${FAMILY_SITE}/automation/` }
+  { id: 'automation', tab: 'Automation', dot: '#22c55e', href: `${FAMILY_SITE}/automation/` },
 ];
 
 export function siteBase(site: URL | undefined): string {
