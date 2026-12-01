@@ -329,14 +329,14 @@
       "permanent": true
     },
     {
-      "source": "/health/:path*",
+      "source": "/health/:path(.*)",
       "has": [
         {
           "type": "host",
           "value": "www.adboost.health"
         }
       ],
-      "destination": "https://www.adboost.media/health/:path*",
+      "destination": "https://www.adboost.media/health/:path",
       "permanent": true
     },
     {
@@ -615,14 +615,14 @@
       "permanent": true
     },
     {
-      "source": "/health/:path*",
+      "source": "/health/:path(.*)",
       "has": [
         {
           "type": "host",
           "value": "adboost.health"
         }
       ],
-      "destination": "https://www.adboost.media/health/:path*",
+      "destination": "https://www.adboost.media/health/:path",
       "permanent": true
     },
     {
