@@ -47,7 +47,7 @@ jobs:
               | $new.redirects[]
               | select(.has == null and (.source | test("[:()*]") | not))
               | select($o[.source] != .destination)
-              | "https://www.adboost.health" + .source')
+              | "https://www.adboost.media" + .source')
           fi
           bash scripts/indexnow.sh "$SINCE" $REDIRECTS
         env:

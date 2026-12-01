@@ -386,7 +386,10 @@ function rehypeTableWrap() {
 // ── Published location: www.adboost.media/health/ ────────────────────────────
 // Runs after every other build step, on the authored output they have checked:
 //   1. moves the files into dist/health/ (404.html stays at the root, where
-//      Vercel looks for the error page);
+//      Vercel looks for the error page; the Bing ownership file and the IndexNow
+//      key stay at the root too, the only paths adboost.health still answers
+//      itself instead of redirecting, and the key is also copied into /health/
+//      so URLs under www.adboost.media/health/ can be submitted with it);
 //   2. rewrites every text file: SITE becomes PUBLISHED, and root-relative URLs
 //      (href/src/action/poster/srcset attributes, the kit Video's data-src and
 //      data-webm, CSS url(), Markdown links in the llms files) gain the BASE prefix;
@@ -399,6 +402,8 @@ function rehypeTableWrap() {
 // (admin.adboost.health) are not site URLs and are left alone, as are links to
 // the rest of www.adboost.media.
 const TEXT = /\.(html|css|js|xml|txt|json|svg|webmanifest)$/;
+const INDEXNOW_KEY_FILE = '70b8bdc92dc75dde445e7495e95258f2.txt';
+const AT_ROOT = new Set(['404.html', 'BingSiteAuth.xml', INDEXNOW_KEY_FILE]);
 const relocate = {
   name: 'relocate',
   hooks: {
@@ -407,9 +412,10 @@ const relocate = {
       const pub = path.join(dist, BASE);
       fs.mkdirSync(pub);
       for (const e of fs.readdirSync(dist)) {
-        if (e === BASE.slice(1) || e === '404.html') continue;
+        if (e === BASE.slice(1) || AT_ROOT.has(e)) continue;
         fs.renameSync(path.join(dist, e), path.join(pub, e));
       }
+      fs.copyFileSync(path.join(dist, INDEXNOW_KEY_FILE), path.join(pub, INDEXNOW_KEY_FILE));
 
       const host = (u) => u.replace(/^https:\/\//, '');
       const prefixUrls = (s) => s.replace(/(url\(\s*['"]?)\/(?!\/)/g, `$1${BASE}/`);
@@ -446,7 +452,7 @@ const relocate = {
           if (!inBase(m[1])) warnings.push(`${rel} has the root-relative path ${m[1]} in a script; relocate does not rewrite it`);
         }
       };
-      const stray = fs.readdirSync(dist).filter((e) => e !== BASE.slice(1) && e !== '404.html');
+      const stray = fs.readdirSync(dist).filter((e) => e !== BASE.slice(1) && !AT_ROOT.has(e));
       if (stray.length) errors.push(`left at the deployment root: ${stray.join(', ')}`);
       for (const f of texts) {
         const rel = '/' + path.relative(dist, f);

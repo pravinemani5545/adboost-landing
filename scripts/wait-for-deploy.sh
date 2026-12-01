@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Wait up to 10 minutes until www.adboost.health serves the expected build.
+# Wait up to 10 minutes until www.adboost.media/health/ serves the expected build.
 # /build.txt is written by astro.config.mjs: line 1 the commit SHA
 # (VERCEL_GIT_COMMIT_SHA), line 2 the build time (ISO 8601, UTC).
 #   WANT_SHA     wait for this commit (a push deploy)
@@ -8,7 +8,7 @@
 set -euo pipefail
 SHA="" AT=""
 for _ in $(seq 1 60); do
-  BUILD=$(curl -sf "https://www.adboost.health/build.txt?t=$(date +%s)" || true)
+  BUILD=$(curl -sf "https://www.adboost.media/health/build.txt?t=$(date +%s)" || true)
   SHA=$(printf '%s\n' "$BUILD" | sed -n 1p)
   AT=$(printf '%s\n' "$BUILD" | sed -n 2p)
   if { [ -z "${WANT_SHA:-}" ] || [ "$SHA" = "$WANT_SHA" ]; } &&

@@ -86,7 +86,7 @@ const ALL_COMPARES: Compare[] = [
     notFit: [
       'You need brand, website, PR or offline marketing from the same team. We do not sell those.',
       'Your patients come mainly from referrals and local search, and paid social is not part of the plan.',
-      'You sell outside health. Our sister brand AdBoost Media works with DTC ecommerce brands outside health.',
+      'You sell outside health. AdBoost Media, our ecommerce team, works with DTC ecommerce brands outside health.',
     ],
     faq: [
       { q: 'Do you do brand, web, and PR too?', a: 'No, deliberately. We focus on paid acquisition, compliant creative and conversion for DTC health brands. If you need a full marketing department, a full-service healthcare agency is the better fit; if you need CAC down and spend scaled, that is us.' },
@@ -145,7 +145,7 @@ const ALL_COMPARES: Compare[] = [
     notFit: [
       'Your in-house team already ships enough tested creative and keeps your ad accounts in good standing.',
       'You need someone embedded full-time across product, retention and analytics rather than an acquisition partner.',
-      'You sell outside health. Our sister brand AdBoost Media works with DTC ecommerce brands outside health.',
+      'You sell outside health. AdBoost Media, our ecommerce team, works with DTC ecommerce brands outside health.',
     ],
     faq: [
       { q: 'Can you work alongside our in-house team?', a: 'Yes. Many partners keep an internal growth lead and use us for compliant creative volume, paid execution and attribution, the pieces that are hardest and slowest to build in-house.' },
@@ -193,14 +193,14 @@ const ALL_COMPARES: Compare[] = [
       {
         id: 'disclosure',
         q: 'Is this page biased against generalist agencies?',
-        html: `<p>We are a specialist, so read this page with that in mind. Our sister brand, <a href="https://www.adboost.media/">AdBoost Media</a>, is itself a DTC ecommerce agency for brands outside health, run by the same senior team. This page does not argue that generalists are worse at ecommerce. It argues that health adds a policy layer, and that you should check whether any agency you hire has it.</p>`,
+        html: `<p>We are a specialist, so read this page with that in mind. Our ecommerce team, <a href="https://www.adboost.media/ecommerce/">AdBoost Media</a>, works with DTC ecommerce brands outside health, with the same senior team. This page does not argue that generalists are worse at ecommerce. It argues that health adds a policy layer, and that you should check whether any agency you hire has it.</p>`,
       },
     ],
     theirFocus: 'Broad DTC and ecommerce growth across categories such as apparel, beauty, food and consumer goods, built on the general paid social, search and email playbook.',
     ourDifference: 'We work only in health, so ad policy review, claims-safe creative and certification sequencing are part of every launch, alongside the same performance discipline.',
     bestWhen: 'A generalist is a good fit if you sell a consumer product with no health claims: the policy layer we specialize in does not apply to you.',
     notFit: [
-      'Your product makes no health claims and needs no certification. Our sister brand AdBoost Media works with DTC ecommerce brands outside health.',
+      'Your product makes no health claims and needs no certification. AdBoost Media, our ecommerce team, works with DTC ecommerce brands outside health.',
       'You need one agency across several non-health brands in a portfolio.',
       'You want a short test sprint: our system takes about 31 days to compound.',
     ],
@@ -266,7 +266,7 @@ const ALL_COMPARES: Compare[] = [
     faq: [
       { q: 'We already use a DTC agency. Should we switch?', a: 'Not necessarily. If your ads are approved, the account is in good standing and CAC holds, keep what works. Ads that keep getting rejected, a restricted account, or creative that cannot clear health review are the signs that a health-specific layer is missing. Run the nine questions on this page with your current agency first.' },
       { q: 'Can a generalist agency run supplement ads?', a: 'Yes, if it knows the claim rules. Supplements may make structure/function claims but not disease claims, and Meta, Google and TikTok each set their own rules for weight-loss and supplement ads, which also vary by market.' },
-      { q: 'Is AdBoost Media the same company as AdBoost Health?', a: 'They are sister brands run by the same senior team. AdBoost Health works only with health, telehealth and supplement brands; AdBoost Media works with DTC ecommerce brands outside health.' },
+      { q: 'Is AdBoost Media the same company as AdBoost Health?', a: 'They are two teams of the same company, AdBoost, run by the same senior team. AdBoost Health works only with health, telehealth and supplement brands; AdBoost Media works with DTC ecommerce brands outside health.' },
     ],
   },
 ];

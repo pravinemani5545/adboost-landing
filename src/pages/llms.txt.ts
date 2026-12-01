@@ -64,7 +64,7 @@ ${posts.map((p) => `- [${p.data.title}](${base}/blog/${p.id}/): ${p.data.descrip
 
 - Book a strategy call: https://www.adboost.health/book/
 - Email: hello@adboost.health
-- Sister agency (ecommerce and DTC brands): https://www.adboost.media/
+- AdBoost Media (ecommerce and DTC brands): https://www.adboost.media/ecommerce/
 `;
 
   return new Response(body, {
