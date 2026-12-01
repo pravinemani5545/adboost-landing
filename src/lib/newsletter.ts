@@ -31,7 +31,7 @@ export function attribution(): Record<string, unknown> {
   }
   let first: { landing?: string; channel?: string } = {};
   try {
-    first = JSON.parse(store('local', 'ab_ft') || '{}');
+    first = JSON.parse(store('local', 'ab_ft_health') || '{}');
   } catch {}
   return {
     page: location.pathname,
