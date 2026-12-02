@@ -1,15 +1,15 @@
 ---
 created: 2026-07-24
-updated: 2026-08-21
+updated: 2026-12-02
 ---
 
 # AdBoost Health: Landing + Blog (Astro 5, static, Vercel)
 
 Marketing site for a health/telehealth growth agency. Conversion goal: booked strategy calls. Every CTA links to `/book/` (`BOOK_PATH` in `src/lib/site.ts`), which embeds Pira's Google Calendar appointment schedule (`BOOKING_EMBED_URL`; bookings get a Google Meet link). Bookings are recorded by `adboost-admin` `/api/booking-webhook` (see its TRACKING.md).
 
-**Canonical domain: `https://www.adboost.health`** (apex 308-redirects to www). It is set once in `astro.config.mjs` `site` and everything derives from it. Never hardcode the apex domain in canonicals, schema, or sitemap references.
+**Live at `https://www.adboost.media/health/` since 2026-12-02** (main = production). `www.adboost.media` rewrites `/health/*` to this project's production domain `adboost-landing.vercel.app`, which answers `/health/*` and sends any other path to the new address. `www.adboost.health` and `adboost.health` 301 page to page to `www.adboost.media/health/<same path>` (`vercel.json`; keep the domain registered for good: links, email). The source still uses `https://www.adboost.health` as `site` in `astro.config.mjs`; the build's `relocate` step rewrites it. Never hardcode either address in canonicals, schema or sitemap references.
 
-**Branch `feat/health-under-media`: published at `https://www.adboost.media/health/`.** The site is still authored as if it sat at the root of `www.adboost.health` (write links as `/blog/x/`, never `/health/blog/x/`; `pnpm dev` serves it at `/`). The `relocate` integration at the end of `astro.config.mjs` then moves the build into `dist/health/` (`404.html` stays at the root), swaps the address to `www.adboost.media/health` and prefixes every root-relative URL, and fails the build on any URL it left outside `/health/` or that does not resolve. `pnpm preview` serves the published layout. `vercel.json` holds published paths (`/health/...`). A root-relative path inside a script is not rewritten (the build warns): use a relative URL or `location` there. Not done on this branch: everything the real move needs outside the build (see the branch's commit message).
+**How the relocation works.** The site is still authored as if it sat at the root of `www.adboost.health` (write links as `/blog/x/`, never `/health/blog/x/`; `pnpm dev` serves it at `/`). The `relocate` integration at the end of `astro.config.mjs` then moves the build into `dist/health/` (`404.html` stays at the root), swaps the address to `www.adboost.media/health` and prefixes every root-relative URL, and fails the build on any URL it left outside `/health/` or that does not resolve. `pnpm preview` serves the published layout. `vercel.json` holds published paths (`/health/...`). A root-relative path inside a script is not rewritten (the build warns): use a relative URL or `location` there. Runbook and launch log: `redesign/one-site/GO-LIVE.md` in the adboost project folder.
 
 ## Copy & content style
 
@@ -70,7 +70,7 @@ Read `src/kit/KIT.md` before touching styles: it is the contract for the kit (to
 
 ## Search Console
 
-Property: `sc-domain:adboost.health` (domain property). Sitemap submitted: `https://www.adboost.health/sitemap-index.xml`.
+Live property: `sc-domain:adboost.media` (Health sitemap `https://www.adboost.media/health/sitemap-index.xml`). The old properties (`sc-domain:adboost.health`, `https://www.adboost.health/`, `https://adboost.health/`) stay verified: Change of Address to www.adboost.media is active on both URL-prefix ones since 2026-12-02.
 
 ### Programmatic GSC access (already set up , use it from any session)
 
@@ -88,9 +88,9 @@ creds=impersonated_credentials.Credentials(source_credentials=src,
   target_scopes=["https://www.googleapis.com/auth/webmasters"])
 g=build("searchconsole","v1",credentials=creds)
 print(g.sites().list().execute())                 # confirm access (siteOwner)
-# g.searchanalytics().query(siteUrl="sc-domain:adboost.health", body={...})
-# g.sitemaps().submit(siteUrl="sc-domain:adboost.health", feedpath="https://www.adboost.health/sitemap-index.xml")
-# g.urlInspection().index().inspect(body={"inspectionUrl":"https://www.adboost.health/","siteUrl":"sc-domain:adboost.health"})
+# g.searchanalytics().query(siteUrl="sc-domain:adboost.media", body={...})
+# g.sitemaps().submit(siteUrl="sc-domain:adboost.media", feedpath="https://www.adboost.media/health/sitemap-index.xml")
+# g.urlInspection().index().inspect(body={"inspectionUrl":"https://www.adboost.media/health/","siteUrl":"sc-domain:adboost.media"})
 PY
 ```
 
