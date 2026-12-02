@@ -72,7 +72,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/protocol",
@@ -83,7 +83,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/free/zero-ban-protocol/",
@@ -94,7 +94,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/free/zero-ban-protocol",
@@ -105,7 +105,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/free/zero-ban-protocol/checklist/",
@@ -116,7 +116,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/checklist/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/free/zero-ban-protocol/checklist",
@@ -127,7 +127,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/checklist/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/case-studies",
@@ -138,7 +138,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/case-studies/:path(.*)",
@@ -149,7 +149,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/case-studies",
@@ -160,7 +160,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/compliance",
@@ -171,7 +171,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/services/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/compliance/:path(.*)",
@@ -182,7 +182,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/services/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/compliance",
@@ -193,7 +193,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/services/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/telehealth/",
@@ -204,7 +204,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/telehealth/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/telehealth",
@@ -215,7 +215,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/telehealth/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/med-spa/",
@@ -226,7 +226,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/med-spa/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/med-spa",
@@ -237,7 +237,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/med-spa/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/glp-1-weight-loss/",
@@ -248,7 +248,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/glp-1-weight-loss/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/glp-1-weight-loss",
@@ -259,7 +259,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/glp-1-weight-loss/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/supplements-dtc/",
@@ -270,7 +270,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/supplements-dtc/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/supplements-dtc",
@@ -281,7 +281,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/supplements-dtc/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/fertility-ivf/",
@@ -292,7 +292,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/fertility-ivf/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/fertility-ivf",
@@ -303,7 +303,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/fertility-ivf/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/peptides/",
@@ -314,7 +314,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/peptides/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/peptides",
@@ -325,7 +325,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/peptides/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/:path(.*)",
@@ -336,7 +336,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks",
@@ -347,7 +347,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guides/health-ad-compliance/",
@@ -358,7 +358,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/advertising/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guides/health-ad-compliance",
@@ -369,7 +369,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/advertising/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guides/:path(.*)",
@@ -380,7 +380,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/advertising/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guides",
@@ -391,7 +391,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/advertising/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/choose-health-growth-agency/",
@@ -402,7 +402,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/compare/generalist-dtc-agency-alternative/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/choose-health-growth-agency",
@@ -413,7 +413,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/compare/generalist-dtc-agency-alternative/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/payback-period/",
@@ -424,7 +424,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/cac-payback-period/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/payback-period",
@@ -435,7 +435,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/cac-payback-period/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/server-side-tracking/",
@@ -446,7 +446,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/capi/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/server-side-tracking",
@@ -457,7 +457,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/capi/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/retention-rate/",
@@ -468,7 +468,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/churn-rate/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/retention-rate",
@@ -479,7 +479,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/churn-rate/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/creative-fatigue/",
@@ -490,7 +490,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/creative-testing/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/creative-fatigue",
@@ -501,7 +501,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/creative-testing/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/choosing-paid-media-agency-2026/",
@@ -512,7 +512,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/choosing-paid-media-agency-2026/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/choosing-paid-media-agency-2026",
@@ -523,7 +523,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/choosing-paid-media-agency-2026/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/b2b-reviews-buying-decisions/",
@@ -534,7 +534,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/b2b-reviews-buying-decisions/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/b2b-reviews-buying-decisions",
@@ -545,7 +545,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/b2b-reviews-buying-decisions/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/ecommerce-advertising-budget/",
@@ -556,7 +556,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/ecommerce-advertising-budget/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/ecommerce-advertising-budget",
@@ -567,7 +567,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/ecommerce-advertising-budget/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/health/:path((?:[^/]+/)*[^/.]+)",
@@ -578,7 +578,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/health/:path(.*)",
@@ -589,7 +589,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/:path((?:[^/]+/)*[^/.]+)",
@@ -600,7 +600,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/:path((?!BingSiteAuth\\.xml$|70b8bdc92dc75dde445e7495e95258f2\\.txt$).*)",
@@ -611,7 +611,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/protocol/",
@@ -622,7 +622,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/protocol",
@@ -633,7 +633,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/free/zero-ban-protocol/",
@@ -644,7 +644,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/free/zero-ban-protocol",
@@ -655,7 +655,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/free/zero-ban-protocol/checklist/",
@@ -666,7 +666,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/checklist/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/free/zero-ban-protocol/checklist",
@@ -677,7 +677,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/zero-ban-protocol/checklist/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/case-studies",
@@ -688,7 +688,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/case-studies/:path(.*)",
@@ -699,7 +699,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/case-studies",
@@ -710,7 +710,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/compliance",
@@ -721,7 +721,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/services/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/compliance/:path(.*)",
@@ -732,7 +732,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/services/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/services/compliance",
@@ -743,7 +743,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/services/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/telehealth/",
@@ -754,7 +754,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/telehealth/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/telehealth",
@@ -765,7 +765,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/telehealth/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/med-spa/",
@@ -776,7 +776,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/med-spa/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/med-spa",
@@ -787,7 +787,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/med-spa/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/glp-1-weight-loss/",
@@ -798,7 +798,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/glp-1-weight-loss/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/glp-1-weight-loss",
@@ -809,7 +809,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/glp-1-weight-loss/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/supplements-dtc/",
@@ -820,7 +820,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/supplements-dtc/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/supplements-dtc",
@@ -831,7 +831,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/supplements-dtc/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/fertility-ivf/",
@@ -842,7 +842,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/fertility-ivf/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/fertility-ivf",
@@ -853,7 +853,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/fertility-ivf/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/peptides/",
@@ -864,7 +864,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/peptides/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/peptides",
@@ -875,7 +875,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/peptides/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks/:path(.*)",
@@ -886,7 +886,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/benchmarks",
@@ -897,7 +897,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/industries/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guides/health-ad-compliance/",
@@ -908,7 +908,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/advertising/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guides/health-ad-compliance",
@@ -919,7 +919,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/advertising/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guides/:path(.*)",
@@ -930,7 +930,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/advertising/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/guides",
@@ -941,7 +941,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/advertising/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/choose-health-growth-agency/",
@@ -952,7 +952,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/compare/generalist-dtc-agency-alternative/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/choose-health-growth-agency",
@@ -963,7 +963,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/compare/generalist-dtc-agency-alternative/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/payback-period/",
@@ -974,7 +974,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/cac-payback-period/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/payback-period",
@@ -985,7 +985,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/cac-payback-period/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/server-side-tracking/",
@@ -996,7 +996,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/capi/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/server-side-tracking",
@@ -1007,7 +1007,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/capi/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/retention-rate/",
@@ -1018,7 +1018,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/churn-rate/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/retention-rate",
@@ -1029,7 +1029,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/churn-rate/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/creative-fatigue/",
@@ -1040,7 +1040,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/creative-testing/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/glossary/creative-fatigue",
@@ -1051,7 +1051,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/glossary/creative-testing/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/choosing-paid-media-agency-2026/",
@@ -1062,7 +1062,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/choosing-paid-media-agency-2026/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/choosing-paid-media-agency-2026",
@@ -1073,7 +1073,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/choosing-paid-media-agency-2026/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/b2b-reviews-buying-decisions/",
@@ -1084,7 +1084,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/b2b-reviews-buying-decisions/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/b2b-reviews-buying-decisions",
@@ -1095,7 +1095,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/b2b-reviews-buying-decisions/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/ecommerce-advertising-budget/",
@@ -1106,7 +1106,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/ecommerce-advertising-budget/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/blog/ecommerce-advertising-budget",
@@ -1117,7 +1117,7 @@
         }
       ],
       "destination": "https://www.adboost.media/blog/ecommerce-advertising-budget/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/health/:path((?:[^/]+/)*[^/.]+)",
@@ -1128,7 +1128,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/health/:path(.*)",
@@ -1139,7 +1139,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/:path((?:[^/]+/)*[^/.]+)",
@@ -1150,7 +1150,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path/",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/:path((?!BingSiteAuth\\.xml$|70b8bdc92dc75dde445e7495e95258f2\\.txt$).*)",
@@ -1161,7 +1161,7 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path",
-      "permanent": true
+      "statusCode": 301
     },
     {
       "source": "/:path((?!health/).*)",
