@@ -1,5 +1,4 @@
 {
-  "trailingSlash": true,
   "headers": [
     {
       "source": "/(.*)",
@@ -76,6 +75,17 @@
       "permanent": true
     },
     {
+      "source": "/protocol",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/zero-ban-protocol/",
+      "permanent": true
+    },
+    {
       "source": "/free/zero-ban-protocol/",
       "has": [
         {
@@ -87,7 +97,29 @@
       "permanent": true
     },
     {
+      "source": "/free/zero-ban-protocol",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/zero-ban-protocol/",
+      "permanent": true
+    },
+    {
       "source": "/free/zero-ban-protocol/checklist/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/zero-ban-protocol/checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/free/zero-ban-protocol/checklist",
       "has": [
         {
           "type": "host",
@@ -120,6 +152,17 @@
       "permanent": true
     },
     {
+      "source": "/case-studies",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/",
+      "permanent": true
+    },
+    {
       "source": "/services/compliance",
       "has": [
         {
@@ -142,7 +185,29 @@
       "permanent": true
     },
     {
+      "source": "/services/compliance",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/services/",
+      "permanent": true
+    },
+    {
       "source": "/benchmarks/telehealth/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/telehealth/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks/telehealth",
       "has": [
         {
           "type": "host",
@@ -164,7 +229,29 @@
       "permanent": true
     },
     {
+      "source": "/benchmarks/med-spa",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/med-spa/",
+      "permanent": true
+    },
+    {
       "source": "/benchmarks/glp-1-weight-loss/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/glp-1-weight-loss/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks/glp-1-weight-loss",
       "has": [
         {
           "type": "host",
@@ -186,7 +273,29 @@
       "permanent": true
     },
     {
+      "source": "/benchmarks/supplements-dtc",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/supplements-dtc/",
+      "permanent": true
+    },
+    {
       "source": "/benchmarks/fertility-ivf/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/fertility-ivf/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks/fertility-ivf",
       "has": [
         {
           "type": "host",
@@ -208,7 +317,29 @@
       "permanent": true
     },
     {
+      "source": "/benchmarks/peptides",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/peptides/",
+      "permanent": true
+    },
+    {
       "source": "/benchmarks/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks",
       "has": [
         {
           "type": "host",
@@ -230,7 +361,29 @@
       "permanent": true
     },
     {
+      "source": "/guides/health-ad-compliance",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/advertising/",
+      "permanent": true
+    },
+    {
       "source": "/guides/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/advertising/",
+      "permanent": true
+    },
+    {
+      "source": "/guides",
       "has": [
         {
           "type": "host",
@@ -252,7 +405,29 @@
       "permanent": true
     },
     {
+      "source": "/blog/choose-health-growth-agency",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/compare/generalist-dtc-agency-alternative/",
+      "permanent": true
+    },
+    {
       "source": "/glossary/payback-period/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/glossary/cac-payback-period/",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/payback-period",
       "has": [
         {
           "type": "host",
@@ -274,7 +449,29 @@
       "permanent": true
     },
     {
+      "source": "/glossary/server-side-tracking",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/glossary/capi/",
+      "permanent": true
+    },
+    {
       "source": "/glossary/retention-rate/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/glossary/churn-rate/",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/retention-rate",
       "has": [
         {
           "type": "host",
@@ -296,7 +493,29 @@
       "permanent": true
     },
     {
+      "source": "/glossary/creative-fatigue",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/glossary/creative-testing/",
+      "permanent": true
+    },
+    {
       "source": "/blog/choosing-paid-media-agency-2026/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/blog/choosing-paid-media-agency-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/choosing-paid-media-agency-2026",
       "has": [
         {
           "type": "host",
@@ -318,6 +537,17 @@
       "permanent": true
     },
     {
+      "source": "/blog/b2b-reviews-buying-decisions",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/blog/b2b-reviews-buying-decisions/",
+      "permanent": true
+    },
+    {
       "source": "/blog/ecommerce-advertising-budget/",
       "has": [
         {
@@ -329,6 +559,28 @@
       "permanent": true
     },
     {
+      "source": "/blog/ecommerce-advertising-budget",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/blog/ecommerce-advertising-budget/",
+      "permanent": true
+    },
+    {
+      "source": "/health/:path((?:[^/]+/)*[^/.]+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/:path/",
+      "permanent": true
+    },
+    {
       "source": "/health/:path(.*)",
       "has": [
         {
@@ -337,6 +589,17 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?:[^/]+/)*[^/.]+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/:path/",
       "permanent": true
     },
     {
@@ -362,6 +625,17 @@
       "permanent": true
     },
     {
+      "source": "/protocol",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/zero-ban-protocol/",
+      "permanent": true
+    },
+    {
       "source": "/free/zero-ban-protocol/",
       "has": [
         {
@@ -373,7 +647,29 @@
       "permanent": true
     },
     {
+      "source": "/free/zero-ban-protocol",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/zero-ban-protocol/",
+      "permanent": true
+    },
+    {
       "source": "/free/zero-ban-protocol/checklist/",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/zero-ban-protocol/checklist/",
+      "permanent": true
+    },
+    {
+      "source": "/free/zero-ban-protocol/checklist",
       "has": [
         {
           "type": "host",
@@ -406,6 +702,17 @@
       "permanent": true
     },
     {
+      "source": "/case-studies",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/",
+      "permanent": true
+    },
+    {
       "source": "/services/compliance",
       "has": [
         {
@@ -428,7 +735,29 @@
       "permanent": true
     },
     {
+      "source": "/services/compliance",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/services/",
+      "permanent": true
+    },
+    {
       "source": "/benchmarks/telehealth/",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/telehealth/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks/telehealth",
       "has": [
         {
           "type": "host",
@@ -450,7 +779,29 @@
       "permanent": true
     },
     {
+      "source": "/benchmarks/med-spa",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/med-spa/",
+      "permanent": true
+    },
+    {
       "source": "/benchmarks/glp-1-weight-loss/",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/glp-1-weight-loss/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks/glp-1-weight-loss",
       "has": [
         {
           "type": "host",
@@ -472,7 +823,29 @@
       "permanent": true
     },
     {
+      "source": "/benchmarks/supplements-dtc",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/supplements-dtc/",
+      "permanent": true
+    },
+    {
       "source": "/benchmarks/fertility-ivf/",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/fertility-ivf/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks/fertility-ivf",
       "has": [
         {
           "type": "host",
@@ -494,7 +867,29 @@
       "permanent": true
     },
     {
+      "source": "/benchmarks/peptides",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/peptides/",
+      "permanent": true
+    },
+    {
       "source": "/benchmarks/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/industries/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks",
       "has": [
         {
           "type": "host",
@@ -516,7 +911,29 @@
       "permanent": true
     },
     {
+      "source": "/guides/health-ad-compliance",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/advertising/",
+      "permanent": true
+    },
+    {
       "source": "/guides/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/advertising/",
+      "permanent": true
+    },
+    {
+      "source": "/guides",
       "has": [
         {
           "type": "host",
@@ -538,7 +955,29 @@
       "permanent": true
     },
     {
+      "source": "/blog/choose-health-growth-agency",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/compare/generalist-dtc-agency-alternative/",
+      "permanent": true
+    },
+    {
       "source": "/glossary/payback-period/",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/glossary/cac-payback-period/",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/payback-period",
       "has": [
         {
           "type": "host",
@@ -560,7 +999,29 @@
       "permanent": true
     },
     {
+      "source": "/glossary/server-side-tracking",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/glossary/capi/",
+      "permanent": true
+    },
+    {
       "source": "/glossary/retention-rate/",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/glossary/churn-rate/",
+      "permanent": true
+    },
+    {
+      "source": "/glossary/retention-rate",
       "has": [
         {
           "type": "host",
@@ -582,7 +1043,29 @@
       "permanent": true
     },
     {
+      "source": "/glossary/creative-fatigue",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/glossary/creative-testing/",
+      "permanent": true
+    },
+    {
       "source": "/blog/choosing-paid-media-agency-2026/",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/blog/choosing-paid-media-agency-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/choosing-paid-media-agency-2026",
       "has": [
         {
           "type": "host",
@@ -604,6 +1087,17 @@
       "permanent": true
     },
     {
+      "source": "/blog/b2b-reviews-buying-decisions",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/blog/b2b-reviews-buying-decisions/",
+      "permanent": true
+    },
+    {
       "source": "/blog/ecommerce-advertising-budget/",
       "has": [
         {
@@ -615,6 +1109,28 @@
       "permanent": true
     },
     {
+      "source": "/blog/ecommerce-advertising-budget",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/blog/ecommerce-advertising-budget/",
+      "permanent": true
+    },
+    {
+      "source": "/health/:path((?:[^/]+/)*[^/.]+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/:path/",
+      "permanent": true
+    },
+    {
       "source": "/health/:path(.*)",
       "has": [
         {
@@ -623,6 +1139,17 @@
         }
       ],
       "destination": "https://www.adboost.media/health/:path",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?:[^/]+/)*[^/.]+)",
+      "has": [
+        {
+          "type": "host",
+          "value": "adboost.health"
+        }
+      ],
+      "destination": "https://www.adboost.media/health/:path/",
       "permanent": true
     },
     {
@@ -766,6 +1293,11 @@
       "source": "/health/blog/ecommerce-advertising-budget/",
       "destination": "https://www.adboost.media/blog/ecommerce-advertising-budget/",
       "permanent": true
+    },
+    {
+      "source": "/",
+      "destination": "/health/",
+      "permanent": false
     }
   ]
 }
