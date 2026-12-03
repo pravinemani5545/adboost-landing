@@ -71,7 +71,7 @@ Start with the general questions for any health growth agency, which we keep on 
 
 ## About the publisher
 
-> **AdBoost Health** wrote this comparison. We're a Toronto-based growth agency for health, telehealth, GLP-1 and supplement brands, with 71+ founders served. For supplement brands we run [paid media](/services/paid-media/) on Meta, Google and TikTok, produce compliant [creative](/services/creative/) in-house, and build [CRO and quiz funnels](/services/cro/). We left ourselves out of the list because we compete with these agencies for the same clients. More on our [supplement work](/industries/supplements-dtc/).
+> **AdBoost Health** wrote this comparison. We're a Toronto-based growth agency for health, telehealth, GLP-1 and supplement brands, part of AdBoost, which has worked with 71+ brands. For supplement brands we run [paid media](/services/paid-media/) on Meta, Google and TikTok, produce compliant [creative](/services/creative/) in-house, and build [CRO and quiz funnels](/services/cro/). We left ourselves out of the list because we compete with these agencies for the same clients. More on our [supplement work](/industries/supplements-dtc/).
 
 ## FAQ
 

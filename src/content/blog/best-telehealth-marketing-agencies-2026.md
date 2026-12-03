@@ -77,7 +77,7 @@ Once you're at real scale and want acquisition as a permanent core competency, a
 
 ## About the publisher
 
-> **AdBoost Health** is the agency behind this list: a Toronto-based team that works only with health, telehealth, GLP-1 and supplement brands, trusted by 71+ founders. Our services are [paid media](/services/paid-media/) on Meta, Google and TikTok, in-house [creative production](/services/creative/), and [CRO and funnels](/services/cro/), including quiz funnels with compliant qualification logic. We kept ourselves off the list and out of the table because we compete with the agencies on it. More on how we work with [telehealth brands](/industries/telehealth/).
+> **AdBoost Health** is the agency behind this list: a Toronto-based team that works only with health, telehealth, GLP-1 and supplement brands, part of AdBoost, which has worked with 71+ brands. Our services are [paid media](/services/paid-media/) on Meta, Google and TikTok, in-house [creative production](/services/creative/), and [CRO and funnels](/services/cro/), including quiz funnels with compliant qualification logic. We kept ourselves off the list and out of the table because we compete with the agencies on it. More on how we work with [telehealth brands](/industries/telehealth/).
 
 ## FAQ
 

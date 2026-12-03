@@ -25,7 +25,7 @@ diagrams:
 
 Supplement paid media has a brutal shape: CAC looks great at $300/day, then you push spend and watch efficiency melt. Most founders conclude "we've saturated our audience." Almost none have. What they've saturated is their *offer-creative combination*, and that's fixable.
 
-Here's the playbook we run when a supplement brand needs spend to scale and CAC to hold, drawn from the [supplement and wellness accounts](/industries/supplements-dtc/) inside our $153M+ of tracked partner revenue.
+Here's the playbook we run when a supplement brand needs spend to scale and CAC to hold, drawn from the [supplement and wellness accounts](/industries/supplements-dtc/) inside AdBoost's $153M+ of tracked revenue.
 
 ## Why does supplement CAC explode when you scale spend?
 

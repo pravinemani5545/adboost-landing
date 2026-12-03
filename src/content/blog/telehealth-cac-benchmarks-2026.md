@@ -49,7 +49,7 @@ diagrams:
 
 "Is our CAC good?" is the most common question founders ask on our strategy calls, usually because their agency reports [CAC](/glossary/cac/) in a vacuum, with no category context. A $250 CAC can be excellent or existential depending on your vertical, AOV, and retention curve.
 
-Across the health and [telehealth accounts](/industries/telehealth/) AdBoost Health manages from Toronto (part of $153M+ in tracked revenue), here's what acquisition actually costs in 2026, and what separates the brands at the top of the range from the ones at the bottom.
+Across the health and [telehealth accounts](/industries/telehealth/) AdBoost Health manages from Toronto (part of AdBoost's $153M+ in tracked revenue), here's what acquisition actually costs in 2026, and what separates the brands at the top of the range from the ones at the bottom.
 
 ## What is a good CAC for a telehealth brand in 2026?
 

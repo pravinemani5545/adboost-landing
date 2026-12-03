@@ -26,7 +26,7 @@ export const GET: APIRoute = async ({ site }) => {
 
   const body = `# AdBoost Health - Full Content
 
-> Growth marketing agency built exclusively for health, telehealth, GLP-1, supplement & wellness brands. 71+ founders served, $153M+ in tracked revenue, 4.9/5 average partner rating. Toronto, remote-first. Book: https://www.adboost.health/book/
+> Growth marketing agency built exclusively for health, telehealth, GLP-1, supplement & wellness brands. Part of AdBoost: 71+ brands served, $153M+ in tracked revenue, 4.9/5 average partner rating. Toronto, remote-first. Book: https://www.adboost.health/book/
 
 ${posts
   .map(

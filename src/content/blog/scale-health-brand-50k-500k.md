@@ -23,7 +23,7 @@ diagrams:
 
 Every founder who's scaled past $50K/month in ad spend has met the same wall: spend goes up 40%, CAC goes up 60%, and the P&L that worked at $50K quietly stops working at $90K. Most conclude the account is "saturated." It almost never is: what's actually happening is that the *system* that produced $50K/month efficiency was never built to produce $300K/month efficiency, and each tier of spend breaks a different part of it.
 
-At AdBoost Health we've sat inside this climb across 71+ partner accounts and $153M+ in tracked revenue. The wall moves, but what breaks at each altitude is predictable.
+AdBoost's teams have sat inside this climb across 71+ brands and $153M+ in tracked revenue. The wall moves, but what breaks at each altitude is predictable.
 
 ## Why does CAC rise as you scale, and how much is normal?
 

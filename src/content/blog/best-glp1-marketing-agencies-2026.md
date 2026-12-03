@@ -73,7 +73,7 @@ General agency diligence (portfolio, reporting, the first 30 days) applies to ev
 
 ## About the publisher
 
-> **AdBoost Health** publishes this list. We're a Toronto-based growth agency that works only with health, telehealth, GLP-1 and supplement brands, and we've served 71+ founders. We offer [paid media](/services/paid-media/) on Meta, Google and TikTok, in-house [creative production](/services/creative/), and [CRO and funnels](/services/cro/). We left ourselves out of the list and the table because a publisher can't rank itself fairly. How we approach GLP-1 accounts is in our [GLP-1 ad compliance guide](/blog/glp1-advertising-compliance-2026/).
+> **AdBoost Health** publishes this list. We're a Toronto-based growth agency that works only with health, telehealth, GLP-1 and supplement brands, part of AdBoost, which has worked with 71+ brands. We offer [paid media](/services/paid-media/) on Meta, Google and TikTok, in-house [creative production](/services/creative/), and [CRO and funnels](/services/cro/). We left ourselves out of the list and the table because a publisher can't rank itself fairly. How we approach GLP-1 accounts is in our [GLP-1 ad compliance guide](/blog/glp1-advertising-compliance-2026/).
 
 ## FAQ
 
