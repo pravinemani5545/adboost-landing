@@ -55,7 +55,7 @@ const ALL_HUBS: PlatformHub[] = [
     slug: 'meta',
     platform: 'Meta',
     seoTitle: 'Meta Health & Wellness Ad Policy: July 2026 Update',
-    metaDescription: 'Meta changed its Health and Wellness ad standard in July 2026 and dropped two side-by-side bans: weight loss and wrinkles. What changed, and how Rx rules differ.',
+    metaDescription: 'Meta changed its Health and Wellness ad standard in July 2026 and dropped two side-by-side bans: weight loss and wrinkles. What changed and how Rx rules differ.',
     h1: 'Meta health and wellness ad policy: what changed in July 2026',
     answer: 'In July 2026 Meta rewrote its Health and Wellness ad standard. The side-by-side bans for weight loss and wrinkle treatments are gone (cosmetic before and after images were already allowed for 18+), and negative self-perception became a ban on statements of inferiority about appearance. Prescription drugs, including GLP-1s, still follow Drugs and Pharmaceuticals.',
     checkedOn: '2026-10-30',
