@@ -11,7 +11,7 @@ Open checklist for descriptions and merges: `docs/META-TODO.md`.
 
 ## 1. Owner decisions that override the plan (2026-10-30)
 
-1. **Trust figures stay.** "71+ founders served", "$153M+ tracked revenue", "4.9 / 5 average
+1. **Trust figures stay.** "71+ brands served", "$153M+ tracked revenue" (both are totals for all of AdBoost, confirmed by the owner 2026-12-02: never "71+ health founders"), "4.9 / 5 average
    rating", "24% lower CAC" and the related figures already on the site are owner-confirmed.
    Do not remove or soften them anywhere. **O20 and O24 are cancelled.** New pages may use these
    figures where natural. Never invent any other number; never add `aggregateRating`.

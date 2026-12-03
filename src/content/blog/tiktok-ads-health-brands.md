@@ -5,7 +5,7 @@ description: "How TikTok reviews health and wellness ads: what gets rejected, wh
 ctaHeading: "Would your ads survive TikTok review?"
 ctaText: "Book a free 30-min call. We audit your TikTok fit and creative and send you a written plan either way."
 pubDate: 2026-08-14
-updatedDate: 2026-10-30
+updatedDate: 2026-12-03
 author: "Amir Salihovic"
 authorTitle: "Co-Founder, AdBoost Health"
 tags: ["TikTok ads", "ad creative", "compliance", "health marketing", "paid media"]
@@ -53,7 +53,7 @@ diagrams:
       - label: "Med spa and cosmetic clinics"
         href: "/advertising/med-spa-on-tiktok/"
         cells:
-          - { text: "May be allowed", level: ok, note: "Cosmetic clinics, for example fillers, 18+. Silent on Botox and on before-and-after imagery" }
+          - { text: "May be allowed", level: ok, note: "Cosmetic clinics, for example fillers, 18+. Silent on Botox; before-and-after imagery must not exaggerate results" }
           - { text: "Aesthetic treatments may be allowed", level: ok, note: "With a TikTok sales rep's permission, 18+; Botox is listed as not allowed; no before-and-after imagery \"where restricted\"" }
           - { text: "Not allowed", level: bad, note: "Cosmetic clinics" }
           - { text: "Not allowed", level: bad, note: "Cosmetic clinics" }
@@ -79,11 +79,11 @@ TikTok health ad policy at a glance, checked Oct 30, 2026. "May be allowed" is T
 | Supplements | **May be allowed:** weight loss supplements and meal replacements, 18+, healthy-lifestyle framing (added by September 2026) | **May be allowed in select countries:** weight loss supplements and meal replacements (TikTok does not say which countries) | **May be allowed:** healthcare supplements, 18+ | [Supplements on TikTok](/advertising/supplements-on-tiktok/) |
 | Telehealth (prescription care) | **May be allowed:** prescription medicine with regulator approval, such as the FDA or Health Canada, and 18+. TikTok does not name telehealth | **Not allowed** (prescription medicine) | **Australia: not allowed.** **New Zealand: policies conflict** | [Telehealth on TikTok](/advertising/telehealth-on-tiktok/) |
 | TRT and testosterone | **Policies conflict.** Controlled drugs and drugs for "enhancement, performance" are listed as not allowed; the prescription exception does not say whether it covers them | **Not allowed** (prescription medicine) | **Australia: not allowed.** **New Zealand: policies conflict** | [TRT on TikTok](/advertising/trt-on-tiktok/) |
-| Med spa and cosmetic clinics | **May be allowed:** cosmetic clinics, for example fillers, 18+. Silent on Botox and on before-and-after imagery | **Aesthetic treatments may be allowed** with a TikTok sales rep's permission, 18+; Botox is listed as not allowed; no before-and-after imagery "where restricted" | **Not allowed** (cosmetic clinics) | [Med spa on TikTok](/advertising/med-spa-on-tiktok/) |
+| Med spa and cosmetic clinics | **May be allowed:** cosmetic clinics, for example fillers, 18+. Silent on Botox; since [March 2026](https://ads.tiktok.com/help/article/update-to-cosmetic-surgery-na-march-2026) cosmetic surgery ads need a sales rep's permission and must not show before-and-after imagery that "exaggerates results" | **Aesthetic treatments may be allowed** with a TikTok sales rep's permission, 18+; Botox is listed as not allowed; no before-and-after imagery "where restricted" | **Not allowed** (cosmetic clinics) | [Med spa on TikTok](/advertising/med-spa-on-tiktok/) |
 
 **TikTok's prescription rule, stated once.** TikTok's [Healthcare and Pharmaceuticals policy](https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals) (last updated September 2026) says prescription medicine "May be allowed" in the United States and Canada with "proof of approval and certification from appropriate local regional regulating authorities" and 18+ targeting, and in New Zealand for users 25 or older (TikTok says to contact its sales representative). It is not allowed in the UK, in every EU market group the page lists, or in Australia. TikTok's [Dangerous Products or Services policy](https://ads.tiktok.com/help/article/tiktok-ads-policy-dangerous-products-or-services) (last updated April 2025) lists "controlled drugs, prescription drugs, and drugs for the purpose of recreation, homeopathy, enhancement, performance, and weight loss" as not allowed, then says prescription drugs "may be allowed in select markets", applicable to Canada and the United States only. The two cannot both be read literally for a GLP-1 or testosterone ad, and neither page names telehealth, GLP-1 or testosterone. Where the table says "policies conflict", that is why.
 
-**What changed in September 2026:** TikTok's [Weight Management and Body Image policy](https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management) added a United States and Canada group and a UK and EU group that list weight loss supplements and meal replacement products as possible. Neither group was on the [June 2026 version of the page](http://web.archive.org/web/20260709235118/https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management).
+**What changed in mid 2026** ([TikTok's change log](https://ads.tiktok.com/resources/help/article/update-to-weight-loss-and-muscle-gain-policy-july-2026) dates the supplements change to July, the policy page is labelled September): TikTok's [Weight Management and Body Image policy](https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management) added a United States and Canada group and a UK and EU group that list weight loss supplements and meal replacement products as possible. Neither group was on the [June 2026 version of the page](http://web.archive.org/web/20260709235118/https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management).
 
 Sources: [TikTok Healthcare and Pharmaceuticals](https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals), [Weight Management and Body Image](https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management) and [Dangerous Products or Services](https://ads.tiktok.com/help/article/tiktok-ads-policy-dangerous-products-or-services), all read Oct 30, 2026.
 

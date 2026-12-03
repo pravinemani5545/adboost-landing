@@ -106,6 +106,30 @@ const POSTS = [
   { slug: "ai-search-healthcare-providers", eyebrow: "AI SEARCH · PATIENT CHOICE",
     l1: "Patients ask AI", accent: "before they book", sub: "How AI answers shape which provider gets the call.",
     card: {"kind": "field", "lab": "AI ANSWER", "badge": "CITED", "tone": "pos", "text": "Well-reviewed <hl>PT clinic</hl> near you, takes your insurance.", "pills": ["AI Mode", "ChatGPT", "Perplexity"]} },
+  { slug: "weight-loss-ads", eyebrow: "COMPLIANCE · WEIGHT LOSS",
+    l1: "Weight loss ads,", accent: "sorted by the rules.", sub: "What Meta, Google and TikTok allow for each offer.",
+    card: {"kind": "rows", "lab": "January pre-launch check", "rows": [{"text": "Offer in the right row", "tag": "SORTED"}, {"text": "Claims fit the program", "tag": "QUALIFIED"}, {"text": "Audience set to adults", "tag": "TARGETED"}]} },
+  { slug: "before-and-after-ads", eyebrow: "CREATIVE · COMPLIANCE",
+    l1: "Before and after ads", accent: "platform by platform.", sub: "Where the photo pair can run, and what it needs first.",
+    card: {"kind": "rows", "lab": "Before the pair runs", "rows": [{"text": "Platform rule checked", "tag": "ALLOWED"}, {"text": "Written ad permission", "tag": "SIGNED"}, {"text": "Typical result on image", "tag": "STATED"}]} },
+  { slug: "healthcare-marketing-agency-pricing", eyebrow: "AGENCIES · PRICING",
+    l1: "What health brands", accent: "pay their agency", sub: "Fee models, published prices and how to compare quotes",
+    card: {"kind": "rows", "lab": "What each fee follows", "rows": [{"text": "Flat monthly retainer", "tag": "SCOPE"}, {"text": "Percentage of ad spend", "tag": "MEDIA"}, {"text": "Per-patient fee", "tag": "COUNSEL"}]} },
+  { slug: "med-spa-advertising", eyebrow: "MED SPA · PAID MEDIA",
+    l1: "Med spa ads, planned", accent: "by treatment", sub: "Rules, offers, geography and tracking to shown consults",
+    card: {"kind": "rows", "lab": "Start with the rule", "rows": [{"text": "Fillers and injectables", "tag": "ADULTS"}, {"text": "Toxin brand keywords", "tag": "CERTIFY"}, {"text": "Weight-loss injections", "tag": "SEPARATE"}]} },
+  { slug: "mental-health-advertising", eyebrow: "MENTAL HEALTH · PAID MEDIA",
+    l1: "Advertise the care,", accent: "not the condition", sub: "Platform rules, pixel risk and tracking to the first session",
+    card: {"kind": "rows", "lab": "Copy review", "rows": [{"text": "Names the service", "tag": "PASS"}, {"text": "Implies a condition", "tag": "REWRITE"}, {"text": "Intake data in events", "tag": "REMOVE"}]} },
+  { slug: "peptide-marketing", eyebrow: "PEPTIDES · COMPLIANCE",
+    l1: "Peptide marketing", accent: "inside the rules", sub: "Advertise the supervised consult, not the vial.",
+    card: {"kind": "rows", "lab": "WHAT CAN RUN", "rows": [{"text": "Prescriber consult", "tag": "RUN"}, {"text": "Factual education", "tag": "REVIEW"}, {"text": "Research-use vials", "tag": "STOP"}]} },
+  { slug: "erectile-dysfunction-ads", eyebrow: "MEN'S HEALTH · AD POLICY",
+    l1: "ED ads, done right:", accent: "medical, never racy", sub: "What Meta, Google and TikTok allow for men's health brands",
+    card: {"kind": "rows", "lab": "Platform status", "rows": [{"text": "Meta, certified and adult", "tag": "ALLOWED"}, {"text": "Google, certified", "tag": "LIMITED"}, {"text": "TikTok, plan on no", "tag": "AVOID"}]} },
+  { slug: "supplement-facebook-ads", eyebrow: "SUPPLEMENTS · META ADS",
+    l1: "Supplement ads", accent: "built for review", sub: "Clear the formula and the claim before you spend.",
+    card: {"kind": "rows", "lab": "BEFORE LAUNCH", "rows": [{"text": "Formula against Meta list", "tag": "CHECK"}, {"text": "Minimum age as a control", "tag": "SET"}, {"text": "Disease words in hooks", "tag": "CUT"}]} },
 ];
 
 // Data-driven card: { kind: 'metric'|'rows'|'field'|'funnel', ... } so a new post
@@ -291,7 +315,7 @@ const html = (p) => `<!doctype html>
   </div>
   <div class="foot">
     <span class="wm"><img src="${LOGO}" alt=""> <b>AdBoost</b> Health</span>
-    <span class="pill">adboost.health/blog</span>
+    <span class="pill">adboost.media/health</span>
   </div>
 </div>
 </body></html>`;

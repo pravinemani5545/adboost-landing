@@ -45,6 +45,7 @@ AdBoost Health only works with health-vertical brands. Every playbook, creative 
 ## Ad compliance by platform × vertical
 
 - [Health ad compliance hub](${base}/advertising/): What's allowed advertising each health vertical on Meta, Google, and TikTok
+- [Health ad policy tracker](${base}/advertising/policy-tracker/): Every dated 2026 change to Meta, Google and TikTok health ad rules, plus FDA, DEA and LegitScript actions, with primary sources (CSV available)
 ${PLATFORM_HUBS.map((h) => `- [${h.h1}](${base}/advertising/${h.slug}/): ${h.metaDescription}\n`).join('')}${AD_POLICIES.map((p) => `- [${p.vertical} on ${p.platform}](${base}/advertising/${p.slug}/)${p.metaDescription ? `: ${p.metaDescription}` : ''}`).join('\n')}
 
 ## Guides & reference

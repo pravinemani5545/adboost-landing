@@ -62,6 +62,7 @@ export const NAV = [
     href: '/tools/',
     children: [
       { label: 'Ad compliance', href: '/advertising/' },
+      { label: 'Policy tracker', href: '/advertising/policy-tracker/' },
       { label: 'Free tools', href: '/tools/' },
       { label: 'Glossary', href: '/glossary/' },
       { label: 'Compare', href: '/compare/' },

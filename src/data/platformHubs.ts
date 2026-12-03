@@ -44,6 +44,7 @@ const G_RX_SERVICES = 'https://support.google.com/adspolicy/answer/15598647';
 const G_NZ = 'https://support.google.com/adspolicy/answer/16985077';
 const G_INDIA = 'https://support.google.com/adspolicy/answer/16990310';
 const G_SPAIN = 'https://support.google.com/adspolicy/answer/17219940';
+const G_CLICKBAIT = 'https://support.google.com/adspolicy/answer/15936667';
 const G_UNRELIABLE = 'https://support.google.com/adspolicy/answer/15936857';
 const FDA_STRUCTURE = 'https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/structurefunction-claims';
 const ext = (href: string, text: string) => `<a href="${href}" target="_blank" rel="noopener">${text}</a>`;
@@ -54,9 +55,9 @@ const ALL_HUBS: PlatformHub[] = [
     slug: 'meta',
     platform: 'Meta',
     seoTitle: 'Meta Health & Wellness Ad Policy: July 2026 Update',
-    metaDescription: 'Meta changed its Health and Wellness ad standard in July 2026: cosmetic before and after images are now allowed for 18+. What changed, and how Rx rules differ.',
+    metaDescription: 'Meta changed its Health and Wellness ad standard in July 2026 and dropped two side-by-side bans: weight loss and wrinkles. What changed, and how Rx rules differ.',
     h1: 'Meta health and wellness ad policy: what changed in July 2026',
-    answer: 'In July 2026 Meta rewrote its Health and Wellness ad standard. Cosmetic before and after images are now allowed for 18+, the side-by-side bans for weight loss and wrinkle treatments are gone, and negative self-perception became a ban on statements of inferiority about appearance. Prescription drugs, including GLP-1s, still follow Drugs and Pharmaceuticals.',
+    answer: 'In July 2026 Meta rewrote its Health and Wellness ad standard. The side-by-side bans for weight loss and wrinkle treatments are gone (cosmetic before and after images were already allowed for 18+), and negative self-perception became a ban on statements of inferiority about appearance. Prescription drugs, including GLP-1s, still follow Drugs and Pharmaceuticals.',
     checkedOn: '2026-10-30',
     sections: [
       {
@@ -129,7 +130,7 @@ const ALL_HUBS: PlatformHub[] = [
       { date: '2024-12', change: 'Previous Health and Wellness version: banned side-by-sides for weight loss and wrinkle treatments, and required 18+ for dietary, health and weight loss products.', sourceUrl: MHW },
     ],
     faq: [
-      { q: 'Are before and after photos allowed in Meta ads now?', a: 'For cosmetic products, procedures and surgeries, yes: since July 2026 Meta allows ads “depicting before and after transformation” for audiences 18 and older. For non-prescription weight-loss products, the side-by-side ban was deleted and ads may show the product’s impact with the time taken to see results. For prescription weight-loss drugs, Meta’s text is silent.' },
+      { q: 'Are before and after photos allowed in Meta ads now?', a: 'For cosmetic products, procedures and surgeries, yes: Meta allows ads “depicting before and after transformation” for audiences 18 and older, and in July 2026 it deleted its side-by-side ban for wrinkle treatments. For non-prescription weight-loss products, the side-by-side ban was deleted and ads may show the product’s impact with the time taken to see results. For prescription weight-loss drugs, Meta’s text is silent.' },
       { q: 'Does the July 2026 change affect GLP-1 ads?', a: 'Only indirectly. Meta sends prescription weight-loss products to its Drugs and Pharmaceuticals standard (LegitScript, Meta authorization, US, Canada or New Zealand, 18+), which has not changed since February 2025 and says nothing about imagery. Non-prescription weight-loss products follow the rewritten Health and Wellness rules.' },
       { q: 'What replaced Meta’s negative self-perception rule?', a: 'A ban on weight loss, weight gain and cosmetic ads that contain “statements of inferiority about physical appearance”: terms, descriptions or questions that are negative and attack an individual’s appearance, specific body parts or hygiene.' },
       { q: 'Can a supplement ad on Meta say it cures a disease?', a: `Not for the eleven diseases on Meta’s list, which includes diabetes, cancer and HIV. Claims about other diseases fall outside Meta’s rule, but under FDA rules ${ext(FDA_STRUCTURE, 'only a drug can claim to diagnose, treat, cure or prevent a disease')}, so a supplement should not make them.` },
@@ -147,7 +148,7 @@ const ALL_HUBS: PlatformHub[] = [
     seoTitle: 'Google Ads Healthcare Policy (2027): Drug Terms & Markets',
     metaDescription: 'Google Ads healthcare policy: restricted drug terms, unapproved substances, the 2026 telemedicine market changes, and where certification fits in.',
     h1: 'Google Ads healthcare policy: drug terms, unapproved substances and markets',
-    answer: 'Google lets ads and landing pages use prescription drug terms for promotion only in campaigns targeting the US, Canada or New Zealand, and only certified advertisers may keyword-target them. Prescribing needs LegitScript plus Google certification. Ephedra, hCG for weight loss and drug-equivalence claims are banned, and in 2026 Google opened telemedicine in New Zealand and Spain.',
+    answer: 'Google lets ads and landing pages use prescription drug terms for promotion only in campaigns targeting the US, Canada or New Zealand, and only certified advertisers may keyword-target them. Prescribing needs LegitScript (or NABP) plus Google certification. Ephedra, hCG for weight loss and drug-equivalence claims are banned, and in 2026 Google opened telemedicine in New Zealand and Spain.',
     checkedOn: '2026-10-30',
     sections: [
       {
@@ -165,7 +166,7 @@ const ALL_HUBS: PlatformHub[] = [
       {
         id: 'certification',
         question: 'Who needs Google’s healthcare certification?',
-        html: '<p>Online pharmacies and telemedicine providers that promote prescription drug services need third-party accreditation first (LegitScript for telemedicine providers) and then Google’s own certification, applied for at the child-account level. Pharmaceutical manufacturers use a separate track. The step-by-step order, and the locations each certification covers, are on our <a href="/advertising/telehealth-on-google/">telehealth on Google rule sheet</a>.</p>',
+        html: '<p>Online pharmacies and telemedicine providers that promote prescription drug services need third-party accreditation first (for telemedicine providers, LegitScript or, in the US, Canada and the UK since November 2026, NABP) and then Google’s own certification, applied for at the child-account level. Pharmaceutical manufacturers use a separate track. The step-by-step order, and the locations each certification covers, are on our <a href="/advertising/telehealth-on-google/">telehealth on Google rule sheet</a>.</p>',
       },
       {
         id: 'markets-2026',
@@ -194,7 +195,7 @@ const ALL_HUBS: PlatformHub[] = [
       {
         id: 'claims',
         question: 'Which health claims does Google disapprove?',
-        html: `<p>Google’s ${ext(G_UNRELIABLE, 'unreliable claims policy')} does not allow claims of unrealistic weight loss within a specific time frame or requiring little effort, or improbable results. If you guarantee a result you need a clear, easy-to-find refund policy, and testimonials that claim specific results need a visible disclaimer that there is no guarantee and results can vary. None of the Google healthcare pages we checked mention before and after imagery or compounded drugs.</p>`,
+        html: `<p>Google’s ${ext(G_UNRELIABLE, 'unreliable claims policy')} does not allow claims of unrealistic weight loss within a specific time frame or requiring little effort, or improbable results. If you guarantee a result you need a clear, easy-to-find refund policy, and testimonials that claim specific results need a visible disclaimer that there is no guarantee and results can vary. Google’s ${ext(G_CLICKBAIT, 'clickbait policy')} does not allow “before and after” images that promote significant alterations to the human body. None of the Google healthcare pages we checked mention compounded drugs.</p>`,
       },
       {
         id: 'suspension',
@@ -210,7 +211,7 @@ const ALL_HUBS: PlatformHub[] = [
     faq: [
       { q: 'Can I use “Ozempic” or “semaglutide” in Google ads?', a: 'In campaigns targeting the US, Canada or New Zealand, yes, in ad text and landing pages, with no certification. Keyword-targeting those terms needs certification. Everywhere else, ads and landing pages may not use them for promotion.' },
       { q: 'Did Spain open to prescription drug ads on Google?', a: 'No. From August 2026 Google lets telemedicine providers promote prescription drug services in Spain, but advertisers cannot promote prescription drugs in their ads and landing pages there. Google’s own pages also disagree on Spain: it is in the Healthcare and medicines country specifics but not in the Prescription drug services location list.' },
-      { q: 'Does Google ban before and after images in health ads?', a: 'None of the Google healthcare pages we checked mention before and after imagery. Its unreliable claims policy bans unrealistic weight loss within a specific time frame or requiring little effort, and requires a visible results-vary disclaimer on testimonials that claim specific results.' },
+      { q: 'Does Google ban before and after images in health ads?', a: 'In part. Google’s clickbait policy does not allow “before and after” images that promote significant alterations to the human body, and its YouTube and Discover requirements list a misleading before-and-after image as a problem. Its unreliable claims policy bans unrealistic weight loss within a specific time frame or requiring little effort, and requires a visible results-vary disclaimer on testimonials that claim specific results.' },
       { q: 'Is “testosterone” a restricted drug term on Google?', a: 'Google’s non-exhaustive list includes Depo-Testosterone and AndroGel but not the bare word “testosterone”, and Google does not say whether the bare word counts. Our guidance is to treat it as a drug term in keywords unless you are certified.' },
     ],
     sources: [

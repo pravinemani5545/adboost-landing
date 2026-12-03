@@ -5,7 +5,7 @@ description: "See why your telehealth ROAS is wrong and fix it: PHI-safe server-
 ctaHeading: "Suspect your ROAS is lying?"
 ctaText: "Book a free 30-min call: we audit your tracking setup and send you a written measurement plan either way."
 pubDate: 2026-07-17
-updatedDate: 2026-07-28
+updatedDate: 2026-12-03
 author: "Amir Salihovic"
 authorTitle: "Co-Founder, AdBoost Health"
 tags: ["attribution", "telehealth", "server-side tracking", "HIPAA", "measurement"]
@@ -41,7 +41,7 @@ We are marketers, not your lawyers; the architecture below is what we implement,
 
 ## Does server-side tracking (CAPI) fix signal loss?
 
-Partially, and the partial matters. [Meta's Conversions API](/glossary/capi/) and Google's Enhanced Conversions move event transmission from the user's browser to your server. That recovers conversions lost to ad blockers and browser restrictions, improves match quality, and, critically for health brands, gives you a **filtering layer**: your server decides exactly which fields leave the building, instead of a pixel vacuuming up whatever's on the page.
+Partially, and the partial matters. [Meta's Conversions API](/glossary/capi/) moves event transmission from the user's browser to your server. Google's enhanced conversions are not the health equivalent: Google's [customer data policy](https://support.google.com/adspolicy/answer/7475709) says conversions related to sensitive categories, including health or medical information such as purchases of medical services, "can't be used for measurement in enhanced conversions". Moving events to your server recovers conversions lost to ad blockers and browser restrictions, improves match quality, and, critically for health brands, gives you a **filtering layer**: your server decides exactly which fields leave the building, instead of a pixel vacuuming up whatever's on the page.
 
 What it doesn't do: [server-side tracking](/glossary/capi/) recovers *delivery* of signals, not *attribution truth*. It will not un-break cross-device journeys or credit the podcast ad that started the journey. Across partner accounts we typically see server-side implementations recover a meaningful double-digit percentage of previously invisible conversions, enough to change bidding behavior and reported CAC, not enough to be the whole answer.
 

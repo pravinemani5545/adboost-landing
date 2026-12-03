@@ -1,0 +1,674 @@
+[
+ {
+  "id": "dea-telemedicine-final-rule-2026-12",
+  "date": "2026-12-02",
+  "platform": "DEA",
+  "verticals": [
+   "TRT and hormones",
+   "Mental health",
+   "Telehealth and Rx"
+  ],
+  "kind": "restricted",
+  "title": "DEA publishes its final rule on prescribing controlled substances by telemedicine",
+  "what": "The rule takes effect January 1, 2027 and creates special registrations for telemedicine prescribing. Temporary audio-video prescribing without a prior in-person visit stays in effect through August 15, 2027.",
+  "means": "Do not promise testosterone or ADHD prescribing beyond August 15, 2027 without confirming your prescribers' registrations.",
+  "source": {
+   "title": "DEA final rule, Federal Register 2026-24421",
+   "url": "https://www.federalregister.gov/documents/2026/12/02/2026-24421/special-registrations-for-telemedicine-and-limited-state-telemedicine-registrations",
+   "accessed": "2026-12-03"
+  },
+  "related": [
+   "/industries/trt-hormone/",
+   "/industries/mental-health/"
+  ]
+ },
+ {
+  "id": "google-nabp-telemedicine-2026-11",
+  "date": "2026-11-04",
+  "dateNote": "Date Google posted the notice; the policy text itself changed between Nov 19 and Nov 22, 2026.",
+  "platform": "Google",
+  "verticals": [
+   "Telehealth and Rx",
+   "GLP-1 and weight loss",
+   "TRT and hormones"
+  ],
+  "kind": "opened",
+  "title": "Google accepts NABP accreditation for telemedicine in the US, Canada and UK",
+  "what": "Google now lets telemedicine advertisers qualify for its certification with the National Association of Boards of Pharmacy (NABP) Healthcare Merchant Accreditation in Canada, the United Kingdom and the United States. It is an extra route: LegitScript certification still works.",
+  "means": "Hold either LegitScript certification or NABP accreditation before you apply to Google, and keep drug promotion out of UK ads and destinations.",
+  "source": {
+   "title": "Google Ads: Update to Healthcare and Medicines Policy (November 2026)",
+   "url": "https://support.google.com/adspolicy/answer/18794834",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-google/",
+   "/advertising/glp-1-on-google/",
+   "/advertising/trt-on-google/"
+  ]
+ },
+ {
+  "id": "legitscript-peptides-2026-11",
+  "date": "2026-11-02",
+  "dateNote": "Effective date stated by LegitScript; article published the same day.",
+  "platform": "LegitScript",
+  "verticals": [
+   "Peptides",
+   "Telehealth and Rx"
+  ],
+  "kind": "opened",
+  "title": "LegitScript stops treating six compounded peptides as an automatic barrier",
+  "what": "LegitScript changed its certification review so that offering BPC-157, TB-500, Epitalon, Semax, KPV or MOTS-C, in the forms named by the new HHS policy, should not by itself prevent certification when all of that policy's conditions are met. Other peptides outside the policy remain \"a barrier to certification\".",
+  "means": "Before you list a peptide, document the exact form, route, 503A compounder and supply chain, and keep any peptide outside the policy off the certified site.",
+  "source": {
+   "title": "LegitScript: HHS's Peptide Compounding Policy, What Healthcare Businesses Need to Know",
+   "url": "https://www.legitscript.com/healthcare/hhs-peptide-compounding-policy-what-healthcare-businesses-need-to-know/",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-google/",
+   "/advertising/telehealth-on-meta/"
+  ]
+ },
+ {
+  "id": "hhs-peptide-enforcement-discretion-2026-10",
+  "date": "2026-10-30",
+  "dateNote": "Federal Register publication date; LegitScript says the notice was filed on Oct 28, 2026.",
+  "platform": "FDA",
+  "verticals": [
+   "Peptides",
+   "Telehealth and Rx"
+  ],
+  "kind": "opened",
+  "title": "HHS will not act against some 503A compounding of listed peptides",
+  "what": "HHS published a notice that it does not intend to take enforcement action against state-licensed pharmacies, federal facilities or licensed physicians that compound certain peptides while the 503A bulks list is written. The notice calls the policy a draft that is \"not binding on HHS or the public\".",
+  "means": "Do not present a compounded peptide as FDA-approved, and do not extend the policy to peptides or sellers it does not cover.",
+  "source": {
+   "title": "Federal Register: Enforcement Discretion Policy Regarding 503A Compounding Using Certain Peptide Bulk Drug Substances",
+   "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22192/enforcement-discretion-policy-regarding-503a-compounding-using-certain-peptide-bulk-drug-substances",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-google/",
+   "/advertising/telehealth-on-meta/"
+  ]
+ },
+ {
+  "id": "fda-telehealth-letter-2026-10",
+  "date": "2026-10-30",
+  "dateNote": "Letter date; FDA posted it on Nov 3, 2026.",
+  "platform": "FDA",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Telehealth and Rx"
+  ],
+  "kind": "enforcement",
+  "title": "FDA warns a telehealth company over compounded GLP-1 claims on its site and X",
+  "what": "FDA told one telehealth company that its website and X posts about compounded semaglutide and tirzepatide were false or misleading, including its own name on pictured labels, comparisons to Ozempic and American-made claims. It said disclaimers \"do not cure\" the overall impression.",
+  "means": "Review social bios, pinned posts and product images against the same rules as the website, and do not rely on a disclaimer to fix a misleading claim.",
+  "source": {
+   "title": "FDA warning letter, October 30, 2026",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ronanrx-inc-dba-ronanrx-737905-10302026",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-meta/",
+   "/advertising/glp-1-on-google/",
+   "/advertising/telehealth-on-meta/"
+  ]
+ },
+ {
+  "id": "tiktok-branded-content-cosmetic-surgery-2026-10",
+  "date": "2026-10-30",
+  "dateNote": "Effective date printed on the policy.",
+  "platform": "TikTok",
+  "verticals": [
+   "Med spa and cosmetic"
+  ],
+  "kind": "opened",
+  "title": "TikTok allows branded content for cosmetic surgery in select markets",
+  "what": "TikTok's Branded Content Policy moved cosmetic surgery, including dental surgery, from prohibited to restricted, 18+, in markets that include the US, Canada, Australia and New Zealand. Cosmetic clinics, telehealth providers, therapy services and weight loss products stay prohibited in branded content.",
+  "means": "Creators can post only when invited by an approved brand through TikTok One, so get TikTok's permission before you brief anyone.",
+  "source": {
+   "title": "TikTok: Branded Content Policy (effective 30 October 2026)",
+   "url": "https://www.tiktok.com/legal/page/global/bc-policy/en",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/med-spa-on-tiktok/"
+  ]
+ },
+ {
+  "id": "tiktok-weight-loss-surgery-us-canada-2026-09",
+  "date": "2026-09",
+  "dateNote": "Page label is September 2026; the Wayback copy of Jul 9, 2026 does not have these rows.",
+  "platform": "TikTok",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Med spa and cosmetic"
+  ],
+  "kind": "opened",
+  "title": "TikTok lists weight loss surgery and meal replacements for the US and Canada",
+  "what": "TikTok's Weight Management policy added a United States and Canada group that may run weight loss surgical procedures, through a sales representative, and meal replacement products. A UK, EU and Israel group may run meal replacements in select countries.",
+  "means": "Contact a TikTok sales representative before you plan surgery ads, target 18+, and keep claims to a healthy lifestyle frame.",
+  "source": {
+   "title": "TikTok: Weight Management and Body Image policy",
+   "url": "https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-tiktok/",
+   "/advertising/med-spa-on-tiktok/"
+  ]
+ },
+ {
+  "id": "tiktok-canada-hormone-panel-tests-2026-09",
+  "date": "2026-09",
+  "dateNote": "Page label is September 2026; the Wayback copy of Jul 10, 2026 does not have the text.",
+  "platform": "TikTok",
+  "verticals": [
+   "TRT and hormones",
+   "Telehealth and Rx"
+  ],
+  "kind": "restricted",
+  "title": "TikTok Canada bars home tests that need a professional to interpret",
+  "what": "TikTok's Canada row for medical devices now lists devices whose results need professional interpretation as not allowed, with \"hormone panel tests\" as its example. COVID-19 tests, glucometers and ovulation kits are listed as possible, 18+.",
+  "means": "Keep at-home hormone or testosterone panels out of TikTok ads targeted to Canada.",
+  "source": {
+   "title": "TikTok: Healthcare and Pharmaceuticals policy",
+   "url": "https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/trt-on-tiktok/",
+   "/advertising/telehealth-on-tiktok/"
+  ]
+ },
+ {
+  "id": "google-spain-telemedicine-2026-08",
+  "date": "2026-08",
+  "dateNote": "Posted Jul 22, 2026, effective August 2026; LegitScript gives Aug 5, 2026.",
+  "platform": "Google",
+  "verticals": [
+   "Telehealth and Rx"
+  ],
+  "kind": "opened",
+  "title": "Google opens prescription drug services to telemedicine in Spain",
+  "what": "Telemedicine providers with LegitScript and Google certification may promote prescription drug services in Spain. Ads and landing pages there still may not promote prescription drugs.",
+  "means": "Get both certifications for Spain and keep drug names out of the ad and the landing page.",
+  "source": {
+   "title": "Google Ads: Update to Healthcare and Medicines Policy (July 2026)",
+   "url": "https://support.google.com/adspolicy/answer/17219940",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-google/"
+  ]
+ },
+ {
+  "id": "fda-peptide-sellers-2026-08",
+  "date": "2026-08-24",
+  "dateNote": "Letter date; FDA posted them on Sep 1, 2026.",
+  "platform": "FDA",
+  "verticals": [
+   "Peptides",
+   "GLP-1 and weight loss"
+  ],
+  "kind": "enforcement",
+  "title": "FDA warns five peptide sellers over websites marketing unapproved drugs",
+  "what": "FDA sent warning letters dated August 24 to five online peptide sellers. One of the letters says a \"research use only\" label does not change that the website shows the products are meant for human use.",
+  "means": "Do not rely on research-use wording: the claims on your site and in your ads decide how FDA reads the product.",
+  "source": {
+   "title": "FDA warning letter, August 24, 2026 (one of five)",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/peak-performance-peptides-735127-08242026",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-google/",
+   "/advertising/supplements-on-google/"
+  ]
+ },
+ {
+  "id": "meta-cosmetic-before-after-2026-07",
+  "date": "2026-07",
+  "dateNote": "Meta's change-log tab reads Jul 22, 2026 in a Toronto browser and Jul 23, 2026 in UTC, so use the month.",
+  "platform": "Meta",
+  "verticals": [
+   "Med spa and cosmetic"
+  ],
+  "kind": "opened",
+  "title": "Meta deletes its side-by-side ban for wrinkle treatments such as fillers",
+  "what": "Meta's Health and Wellness standard dropped its ban on side-by-side comparisons for wrinkle treatments such as Botox and dermal fillers. The line allowing cosmetic products, procedures and surgeries \"depicting before and after transformation\" for 18+ did not change.",
+  "means": "You can test before and after creative for cosmetic procedures at 18+, as long as no copy attacks the viewer's appearance.",
+  "source": {
+   "title": "Meta Ad Standards: Health and Wellness, change log",
+   "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/med-spa-on-meta/"
+  ]
+ },
+ {
+  "id": "meta-weight-loss-side-by-side-2026-07",
+  "date": "2026-07",
+  "dateNote": "Meta's change-log tab reads Jul 22, 2026 in a Toronto browser and Jul 23, 2026 in UTC, so use the month.",
+  "platform": "Meta",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Supplements"
+  ],
+  "kind": "opened",
+  "title": "Meta deletes its ban on side-by-side weight loss comparisons",
+  "what": "Meta removed the line that barred side-by-side weight loss comparisons. Ads for non-prescription weight loss products may show people using the product and its impact if they \"clearly indicate the time taken\" to see results, 18+ only.",
+  "means": "State the time to results in any transformation creative, and route prescription weight loss ads to the Drugs and Pharmaceuticals rules.",
+  "source": {
+   "title": "Meta Ad Standards: Health and Wellness, change log",
+   "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-meta/",
+   "/advertising/supplements-on-meta/"
+  ]
+ },
+ {
+  "id": "meta-cure-claims-clickbait-2026-07",
+  "date": "2026-07",
+  "dateNote": "Meta's change-log tab reads Jul 22, 2026 in a Toronto browser and Jul 23, 2026 in UTC, so use the month.",
+  "platform": "Meta",
+  "verticals": [
+   "Supplements",
+   "GLP-1 and weight loss"
+  ],
+  "kind": "restricted",
+  "title": "Meta bans cure claims for eleven diseases and health clickbait",
+  "what": "Meta added a closed list of eleven incurable diseases, including diabetes, cancer and thyroid disease, that ads cannot claim to cure, heal or eliminate, and a rule against sensational health claims. Timed outcomes need \"disclaimers or qualifiers\", and weight loss ads cannot credit results to a wearable alone.",
+  "means": "Check headlines, thumbnails and doctor quotes for cure wording, and qualify every result that has a time attached.",
+  "source": {
+   "title": "Meta Ad Standards: Health and Wellness, change log",
+   "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/supplements-on-meta/",
+   "/advertising/glp-1-on-meta/"
+  ]
+ },
+ {
+  "id": "meta-appearance-wording-2026-07",
+  "date": "2026-07",
+  "dateNote": "Meta's change-log tab reads Jul 22, 2026 in a Toronto browser and Jul 23, 2026 in UTC, so use the month.",
+  "platform": "Meta",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Med spa and cosmetic",
+   "Supplements"
+  ],
+  "kind": "clarified",
+  "title": "Meta swaps its negative self-perception rule for an appearance-attack rule",
+  "what": "Meta deleted its wording on negative self-perception and perfect body types. Ads for weight loss and cosmetic products now cannot contain \"statements of inferiority about physical appearance\", meaning terms, descriptions or questions that attack a person's appearance, body parts or hygiene.",
+  "means": "Remove openers that insult or question a body part, even when the rest of the ad is compliant.",
+  "source": {
+   "title": "Meta Ad Standards: Health and Wellness, change log",
+   "url": "https://transparency.meta.com/policies/ad-standards/restricted-goods-services/health-wellness/",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/med-spa-on-meta/",
+   "/advertising/glp-1-on-meta/",
+   "/advertising/supplements-on-meta/"
+  ]
+ },
+ {
+  "id": "tiktok-weight-supplements-2026-07",
+  "date": "2026-07",
+  "dateNote": "Month from TikTok's change log. The Wayback copy of the policy from Jul 9, 2026 does not have it yet.",
+  "platform": "TikTok",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Supplements"
+  ],
+  "kind": "opened",
+  "title": "TikTok opens weight management supplement ads in EMEA and the Americas",
+  "what": "TikTok updated its Weight Management policy to allow weight management supplement ads in EMEA, North America and Latin America. Ads must be age-targeted and the products licensed by local regulators where required.",
+  "means": "Target 18+, keep healthy lifestyle framing and make no claim that the product works without diet or exercise.",
+  "source": {
+   "title": "TikTok: Update to Weight loss and Muscle Gain Policy (July 2026)",
+   "url": "https://ads.tiktok.com/resources/help/article/update-to-weight-loss-and-muscle-gain-policy-july-2026",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/supplements-on-tiktok/",
+   "/advertising/glp-1-on-tiktok/"
+  ]
+ },
+ {
+  "id": "tiktok-europe-aesthetics-2026-06",
+  "date": "2026-06",
+  "dateNote": "Page label was June 2026; the change falls between Wayback copies of Mar 23 and Jun 17, 2026.",
+  "platform": "TikTok",
+  "verticals": [
+   "Med spa and cosmetic"
+  ],
+  "kind": "opened",
+  "title": "TikTok adds aesthetic treatments by permission in the UK and parts of the EU",
+  "what": "TikTok replaced its cosmetic clinic rows for the UK, Germany, France, Italy, Spain and other listed markets with aesthetic treatments that may run 18+ with a sales representative's permission, such as dermal fillers. Botox, elective surgery and weight loss surgery are not allowed there.",
+  "means": "Get a sales representative's permission first, drop Botox from UK and EU creative, and leave out before and after imagery where it is restricted.",
+  "source": {
+   "title": "TikTok: Healthcare and Pharmaceuticals policy",
+   "url": "https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/med-spa-on-tiktok/"
+  ]
+ },
+ {
+  "id": "fda-ketamine-sellers-2026-06",
+  "date": "2026-06-23",
+  "dateNote": "Letter date; FDA posted them on Jul 7, 2026.",
+  "platform": "FDA",
+  "verticals": [
+   "Mental health",
+   "Telehealth and Rx"
+  ],
+  "kind": "enforcement",
+  "title": "FDA warns 14 online sellers of unapproved ketamine",
+  "what": "FDA sent 14 warning letters dated June 23 to websites selling unapproved ketamine products. One letter cites site claims about \"depression treatment\" as evidence of intended use as a drug.",
+  "means": "Do not sell ketamine without a valid prescription and supervision, and treat depression claims on your site as drug claims.",
+  "source": {
+   "title": "FDA warning letter, June 23, 2026 (one of 14)",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/ketamine-troche-store-wwwketaminetrochestorecom-722122-06232026",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-google/",
+   "/advertising/telehealth-on-meta/"
+  ]
+ },
+ {
+  "id": "fda-telehealth-promotion-page-2026-06",
+  "date": "2026-06-15",
+  "dateNote": "Publication date in FDA's page metadata.",
+  "platform": "FDA",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Telehealth and Rx"
+  ],
+  "kind": "clarified",
+  "title": "FDA lists the compounded drug claims telehealth companies should not make",
+  "what": "FDA published a page for telehealth companies that lists claims it treats as false or misleading: implying the company is the compounder, calling a compounded drug generic or the same as an approved one, and claiming it is FDA-approved or clinically proven. It also says FDA \"does not approve or license any facility\".",
+  "means": "Use the list as a pre-flight check on every landing page and ad, including pharmacy sourcing claims.",
+  "source": {
+   "title": "FDA: FDA to Telehealth Companies, What to Know When Promoting Compounded Drugs",
+   "url": "https://www.fda.gov/drugs/human-drug-compounding/fda-telehealth-companies-what-know-when-promoting-compounded-drugs",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-meta/",
+   "/advertising/glp-1-on-google/",
+   "/advertising/telehealth-on-meta/"
+  ]
+ },
+ {
+  "id": "fda-25-telehealth-letters-2026-06",
+  "date": "2026-06-08",
+  "dateNote": "Letter date; FDA posted them on Jun 16, 2026.",
+  "platform": "FDA",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Telehealth and Rx",
+   "Med spa and cosmetic"
+  ],
+  "kind": "enforcement",
+  "title": "FDA sends 25 more warning letters on compounded GLP-1 marketing",
+  "what": "FDA issued 25 letters to telehealth companies and clinics over website claims about compounded semaglutide and tirzepatide. Cited claims include \"Same active ingredient as Wegovy and Ozempic\" and sourcing from FDA-approved pharmacies.",
+  "means": "Remove same-ingredient, clinically proven and FDA-approved pharmacy claims from compounded GLP-1 pages.",
+  "source": {
+   "title": "FDA: Warning Letters database (subject: False & Misleading Claims/Misbranded, Telehealth)",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/compliance-actions-and-activities/warning-letters",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-meta/",
+   "/advertising/glp-1-on-google/",
+   "/advertising/telehealth-on-google/"
+  ]
+ },
+ {
+  "id": "google-demand-gen-sensitive-2026-06",
+  "date": "2026-06-03",
+  "dateNote": "Date Google posted the notice.",
+  "platform": "Google",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Telehealth and Rx",
+   "TRT and hormones",
+   "Med spa and cosmetic",
+   "Mental health"
+  ],
+  "kind": "clarified",
+  "title": "Google says Demand Gen may not serve for health categories",
+  "what": "Google added a note that Discovery and Demand Gen campaigns use advertiser-curated audiences by default and \"may be restricted from serving\" when they promote products in sensitive interest categories. Health and restricted drug terms are two of those categories.",
+  "means": "Do not plan Demand Gen as a main channel for health offers, and use predefined Google audiences where you can.",
+  "source": {
+   "title": "Google Ads: Updates to Restricted targeting in Personalized advertising (June 2026)",
+   "url": "https://support.google.com/adspolicy/answer/17135641",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-google/",
+   "/advertising/glp-1-on-google/",
+   "/advertising/med-spa-on-google/",
+   "/advertising/trt-on-google/"
+  ]
+ },
+ {
+  "id": "tiktok-weight-markets-2026-05",
+  "date": "2026-05",
+  "dateNote": "Month from TikTok's change log; the Wayback copy of May 20, 2026 still had the old text.",
+  "platform": "TikTok",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Supplements",
+   "Med spa and cosmetic"
+  ],
+  "kind": "opened",
+  "title": "TikTok opens weight loss categories in 29 markets outside the US and EU",
+  "what": "TikTok opened weight loss surgery, weight loss supplement and meal replacement ads in ten Asia-Pacific markets, including Australia and New Zealand, and surgery and meal replacements in 19 more, including the UAE and South Africa.",
+  "means": "Work with a TikTok sales representative, age-target the ads and hold local licences before you launch in these markets.",
+  "source": {
+   "title": "TikTok: Update to Weight Management and Body Image Policy (May 2026)",
+   "url": "https://ads.tiktok.com/resources/help/article/update-to-weight-management-and-body-image-policy-may-2026",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/supplements-on-tiktok/",
+   "/advertising/glp-1-on-tiktok/",
+   "/advertising/med-spa-on-tiktok/"
+  ]
+ },
+ {
+  "id": "tiktok-weight-claims-2026-05",
+  "date": "2026-05",
+  "dateNote": "Month from TikTok's change log; the policy page was labelled June 2026.",
+  "platform": "TikTok",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Supplements",
+   "Med spa and cosmetic"
+  ],
+  "kind": "restricted",
+  "title": "TikTok tightens weight, muscle gain and body image claims worldwide",
+  "what": "TikTok rewrote its global Weight Management and Body Image rules to cover muscle gain claims, risky weight behaviors and messages that tie appearance to confidence, desirability or success. The rewrite also dropped an older list that named \"weight loss injections\" as not allowed in select countries, including the US, Canada and the UK.",
+  "means": "Remove confidence and life-improvement promises tied to weight, and do not read the deleted list as permission for weight loss injections.",
+  "source": {
+   "title": "TikTok: Update to Weight Management and Body Image Policy (May 2026)",
+   "url": "https://ads.tiktok.com/resources/help/article/update-to-weight-management-and-body-image-policy-may-2026",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-tiktok/",
+   "/advertising/supplements-on-tiktok/",
+   "/advertising/med-spa-on-tiktok/"
+  ]
+ },
+ {
+  "id": "google-new-zealand-telemedicine-2026-04",
+  "date": "2026-04-07",
+  "dateNote": "Date Google posted the notice; effective April 2026.",
+  "platform": "Google",
+  "verticals": [
+   "Telehealth and Rx"
+  ],
+  "kind": "opened",
+  "title": "Google opens prescription drug services to telemedicine in New Zealand",
+  "what": "Telemedicine providers with LegitScript and Google certification may promote prescription drug services in New Zealand.",
+  "means": "Apply for LegitScript first, then Google certification for New Zealand, before you serve ads there.",
+  "source": {
+   "title": "Google Ads: Update to Healthcare and Medicines Policy (April 2026)",
+   "url": "https://support.google.com/adspolicy/answer/16985077",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-google/"
+  ]
+ },
+ {
+  "id": "google-india-online-pharmacies-2026-04",
+  "date": "2026-04-07",
+  "dateNote": "Date Google posted the notice; effective April 2026.",
+  "platform": "Google",
+  "verticals": [
+   "Telehealth and Rx"
+  ],
+  "kind": "opened",
+  "title": "Google opens prescription drug services to online pharmacies in India",
+  "what": "Online pharmacies with LegitScript and Google certification may promote prescription drug services in India. Ads and landing pages there may not promote prescription drugs.",
+  "means": "Get LegitScript certified, apply to Google for India, and keep drug names out of the ads and landing pages.",
+  "source": {
+   "title": "Google Ads: Update to Google Ads Healthcare and Medicines Policy (April 2026)",
+   "url": "https://support.google.com/adspolicy/answer/16990310",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-google/"
+  ]
+ },
+ {
+  "id": "tiktok-cosmetic-surgery-us-canada-2026-03",
+  "date": "2026-03",
+  "dateNote": "Month from TikTok's change log; Wayback copies of Mar 7 and Mar 23, 2026 bracket the change.",
+  "platform": "TikTok",
+  "verticals": [
+   "Med spa and cosmetic"
+  ],
+  "kind": "opened",
+  "title": "TikTok allows cosmetic surgery ads in the US and Canada",
+  "what": "TikTok opened cosmetic surgery and related aesthetic procedures in the US and Canada, with a sales representative's permission and age targeting. Ads must disclose risks and recovery times and must not show before and after imagery that \"exaggerates results\".",
+  "means": "Get permission from a TikTok sales representative, disclose risks and recovery times, and avoid exaggerated before and after creative.",
+  "source": {
+   "title": "TikTok: Update to Cosmetic Surgery Policy (March 2026)",
+   "url": "https://ads.tiktok.com/resources/help/article/update-to-cosmetic-surgery-na-march-2026",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/med-spa-on-tiktok/"
+  ]
+ },
+ {
+  "id": "tiktok-branded-content-rx-vitamins-2026-03",
+  "date": "2026-03",
+  "dateNote": "Page label is March 2026; the Wayback copy of Mar 27, 2026 still showed the old text.",
+  "platform": "TikTok",
+  "verticals": [
+   "Telehealth and Rx",
+   "Supplements"
+  ],
+  "kind": "opened",
+  "title": "TikTok allows branded content for prescription medicines and vitamins",
+  "what": "TikTok's Branded Content Policy moved prescription medicines (US and Canada only) and vitamin supplements (ten markets, including the US and Canada) from prohibited to restricted, 18+. Telehealth providers, online pharmacies and weight loss products stayed prohibited.",
+  "means": "Only approved brands can invite creators, through TikTok One, so do not brief creators on a prescription or vitamin product without TikTok's permission.",
+  "source": {
+   "title": "TikTok: Branded Content Policy, Wayback copy of Apr 13, 2026",
+   "url": "https://web.archive.org/web/20260413115515/https://www.tiktok.com/legal/page/global/bc-policy/en",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/telehealth-on-tiktok/",
+   "/advertising/supplements-on-tiktok/"
+  ]
+ },
+ {
+  "id": "fda-glp1-online-sellers-2026-03",
+  "date": "2026-03-31",
+  "dateNote": "Letter date; FDA posted them on Apr 7, 2026.",
+  "platform": "FDA",
+  "verticals": [
+   "Peptides",
+   "GLP-1 and weight loss"
+  ],
+  "kind": "enforcement",
+  "title": "FDA warns seven online sellers of unapproved GLP-1 products and peptides",
+  "what": "FDA sent seven letters to peptide sites and eBay stores offering products sold as GLP-1s. Letters in the batch say \"Research Use Only\" labels do not outweigh website evidence that the products are for human use.",
+  "means": "Keep unapproved GLP-1 peptides, patches and oral solutions out of ads and stores, whatever the label says.",
+  "source": {
+   "title": "FDA warning letter, March 31, 2026 (one of seven)",
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/gram-peptides-721806-03312026",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-google/",
+   "/advertising/supplements-on-google/"
+  ]
+ },
+ {
+  "id": "fda-30-telehealth-letters-2026-03",
+  "date": "2026-03-03",
+  "dateNote": "Announcement date; the letters themselves are dated Feb 20, 2026.",
+  "platform": "FDA",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Telehealth and Rx"
+  ],
+  "kind": "enforcement",
+  "title": "FDA announces 30 warning letters on compounded GLP-1 marketing",
+  "what": "FDA announced letters to 30 telehealth companies over false or misleading website claims about compounded GLP-1s. The main violations were \"claims implying sameness\" with approved drugs and branding that hid who compounds the product.",
+  "means": "Name the compounder, drop sameness claims and do not put your brand on a compounded drug without qualification.",
+  "source": {
+   "title": "FDA: FDA Warns 30 Telehealth Companies Against Illegal Marketing of Compounded GLP-1s",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-warns-30-telehealth-companies-against-illegal-marketing-compounded-glp-1s",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-meta/",
+   "/advertising/glp-1-on-google/",
+   "/advertising/telehealth-on-meta/"
+  ]
+ },
+ {
+  "id": "fda-compounded-glp1-statement-2026-02",
+  "date": "2026-02-06",
+  "dateNote": "Date of the FDA statement.",
+  "platform": "FDA",
+  "verticals": [
+   "GLP-1 and weight loss",
+   "Telehealth and Rx"
+  ],
+  "kind": "clarified",
+  "title": "FDA says what compounded GLP-1 promotions cannot claim",
+  "what": "FDA announced steps against mass-marketed compounded GLP-1s and said companies cannot claim compounded products are generic versions of, or the same as, approved drugs. They also cannot claim the \"same active ingredient\" or that the product is clinically proven.",
+  "means": "Remove generic, same-as, same-active-ingredient and clinically proven wording from compounded GLP-1 ads and pages.",
+  "source": {
+   "title": "FDA: FDA Intends to Take Action Against Non-FDA-Approved GLP-1 Drugs",
+   "url": "https://www.fda.gov/news-events/press-announcements/fda-intends-take-action-against-non-fda-approved-glp-1-drugs",
+   "accessed": "2026-12-02"
+  },
+  "related": [
+   "/advertising/glp-1-on-meta/",
+   "/advertising/glp-1-on-google/",
+   "/advertising/telehealth-on-google/"
+  ]
+ }
+]

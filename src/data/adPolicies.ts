@@ -92,6 +92,12 @@ const G_NZ = 'https://support.google.com/adspolicy/answer/16985077';
 const G_INDIA = 'https://support.google.com/adspolicy/answer/16990310';
 const G_SPAIN = 'https://support.google.com/adspolicy/answer/17219940';
 const G_UNRELIABLE = 'https://support.google.com/adspolicy/answer/15936857';
+const G_NABP = 'https://support.google.com/adspolicy/answer/18794834';
+const G_CLICKBAIT = 'https://support.google.com/adspolicy/answer/15936667';
+const TT_MISLEADING = 'https://ads.tiktok.com/help/article/tiktok-ads-policy-misleading-and-false-content';
+const TT_SURGERY = 'https://ads.tiktok.com/help/article/update-to-cosmetic-surgery-na-march-2026';
+const TT_WEIGHT_JULY = 'https://ads.tiktok.com/resources/help/article/update-to-weight-loss-and-muscle-gain-policy-july-2026';
+const M_UNSAFE = 'https://www.facebook.com/business/help/432240224665596';
 const G_TARGETING = 'https://support.google.com/adspolicy/answer/143465';
 const TT_HEALTH = 'https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals';
 const TT_WEIGHT = 'https://ads.tiktok.com/help/article/tiktok-ads-policy-weight-management';
@@ -106,6 +112,7 @@ const HHS_HIPAA = 'https://www.hhs.gov/hipaa/index.html';
 const TELEHEALTH_ON_GOOGLE = '<a href="/advertising/telehealth-on-google/">telehealth on Google sheet</a>';
 const TIKTOK_TABLE = '<a href="/blog/tiktok-ads-health-brands/">TikTok health ad policy table</a>';
 
+const D2 = '2026-12-03';  // the December 2026 corrections
 const D1 = '2026-10-30';  // deploy D1: the dated notes below
 const Y = POLICY_YEAR;
 
@@ -170,11 +177,11 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     seoTitle: `GLP-1 Ads on Google: ${Y} Policy & Certification Rules`,
     metaDescription: `Google allows GLP-1 drug names like semaglutide in ad text only in the US, Canada and New Zealand, and bidding on them needs certification. The ${Y} rules.`,
     h1: `Advertising GLP-1 on Google Ads: ${Y} certification & keyword rules`,
-    answer: 'Google lets ads and landing pages use GLP-1 drug terms such as semaglutide, tirzepatide, Ozempic, Wegovy, Mounjaro and Zepbound only in campaigns targeting the US, Canada or New Zealand, and keyword-targeting them requires certification. Providers that prescribe need LegitScript, then Google certification. hCG for weight loss and “as effective as a prescription drug” claims are banned.',
+    answer: 'Google lets ads and landing pages use GLP-1 drug terms such as semaglutide, tirzepatide, Ozempic, Wegovy, Mounjaro and Zepbound only in campaigns targeting the US, Canada or New Zealand, and keyword-targeting them requires certification. Providers that prescribe need LegitScript (or NABP), then Google certification. hCG for weight loss and “as effective as a prescription drug” claims are banned.',
     changeNotes: [
       { kind: 'corrected', date: D1, text: 'The US, Canada and New Zealand limit applies to drug names in ads and landing pages; certified online pharmacies and telemedicine providers may keyword-target prescription drug terms in more locations. We also removed compounded-drug rules we had attributed to Google; those are FDA and FTC matters.', sources: [{ label: 'Google: Restricted drug terms', url: G_TERMS }, { label: 'Google: Prescription drug services', url: G_RX_SERVICES }] },
     ],
-    certification: `In campaigns targeting the US, Canada or New Zealand you need no certification to use prescription drug terms in ad text and landing pages, but you must be certified to keyword-target them. Outside those three countries, ads and landing pages may not use the terms for promotion, though certified online pharmacies and telemedicine providers may target them in the locations Google lists. A provider that prescribes or dispenses GLP-1s needs LegitScript first and then Google’s certification; the steps are on our ${TELEHEALTH_ON_GOOGLE}.`,
+    certification: `In campaigns targeting the US, Canada or New Zealand you need no certification to use prescription drug terms in ad text and landing pages, but you must be certified to keyword-target them. Outside those three countries, ads and landing pages may not use the terms for promotion, though certified online pharmacies and telemedicine providers may target them in the locations Google lists. A provider that prescribes or dispenses GLP-1s needs LegitScript first (or, in the US, Canada and the UK, NABP accreditation) and then Google’s certification; the steps are on our ${TELEHEALTH_ON_GOOGLE}.`,
     prohibited: [
       'Prescription drug terms in ads or landing pages for campaigns outside the US, Canada and New Zealand (non-promotional uses such as regulatory warnings are permitted)',
       'Keyword-targeting GLP-1 drug terms without certification',
@@ -220,7 +227,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     h1: `Advertising GLP-1 on TikTok: ${Y} rules by market (and what to run instead)`,
     answer: 'TikTok’s Dangerous Products policy lists drugs for weight loss as not allowed, while its Healthcare policy may allow prescription medicine in the US and Canada with regulator approval. The two conflict, and neither names GLP-1. In the UK, EU and Australia, prescription medicine is not allowed. Since September 2026, weight loss supplements may run in more markets.',
     changeNotes: [
-      { kind: 'changed', date: D1, text: 'What changed in September 2026: TikTok’s Weight Management policy now lists weight loss supplements and meal replacements as possible in the US, Canada and most of Europe, 18+ with healthy lifestyle framing.', sources: [{ label: 'TikTok Weight Management policy', url: TT_WEIGHT }] },
+      { kind: 'changed', date: D1, text: 'What changed in mid 2026: TikTok’s Weight Management policy now lists weight loss supplements and meal replacements as possible in the US, Canada and most of Europe, 18+ with healthy lifestyle framing. TikTok’s change log dates the supplements change to July 2026; the policy page is labelled September 2026.', sources: [{ label: 'TikTok change log (July 2026)', url: TT_WEIGHT_JULY }, { label: 'TikTok Weight Management policy', url: TT_WEIGHT }] },
       { kind: 'corrected', date: D1, text: 'TikTok’s policies conflict on prescription weight-loss drugs in the US and Canada. This page previously said GLP-1 ads were banned outright there and that no certification could unlock them.', sources: [{ label: 'TikTok Dangerous Products policy', url: TT_DANGER }] },
     ],
     certification: `No LegitScript-style certification applies. The prescription medicine exception (see the ${TIKTOK_TABLE}) asks for proof of approval from the regional regulator, such as the FDA or Health Canada, and 18+ targeting. Neither TikTok page names GLP-1 or says who can supply that proof. TikTok’s Asia-Pacific weight-management list covers weight loss surgical procedures (through a TikTok sales representative), supplements and meal replacements, not prescription drugs.`,
@@ -234,7 +241,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     ],
     guidance: [
       'GLP-1 drug names in any TikTok ad. With TikTok’s two policies in conflict, we keep them out.',
-      'Before and after imagery for weight loss. TikTok’s Weight Management page does not mention it; we leave it out.',
+      'Before and after imagery for weight loss. TikTok’s Misleading and False Content policy bars product comparisons, such as before and after results, that may give viewers a false or distorted impression; we leave it out.',
     ],
     requirements: 'Any weight-loss claim must target 18+ and be made through the promotion of a healthy lifestyle, subject to local licensing (Weight Management policy).',
     rejectionReasons: [
@@ -248,7 +255,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     howToComply: 'Use TikTok for GLP-1 education and demand: healthy-lifestyle content with no drug names, no unrealistic or effortless weight-loss claims and no body-shaming, targeted 18+. A non-prescription weight loss supplement or meal replacement may now run in the US, Canada and listed European markets. Capture prescription demand on Google and Meta, where the certified paths are written down.',
     faq: [
       { q: 'Can I advertise a GLP-1 program on TikTok?', a: 'Not with confidence. TikTok lists drugs for weight loss as not allowed, its prescription medicine exception for the US and Canada does not name GLP-1, and the UK, EU and Australia do not allow prescription medicine at all. Healthy-lifestyle content that names no drug is the route that clearly fits TikTok’s written rules.' },
-      { q: 'What changed in TikTok’s weight management policy in September 2026?', a: 'TikTok’s Weight Management page (last updated September 2026) now lists weight loss supplements and meal replacement products as possible in the United States and Canada and in a UK and EU group (“select countries”, which the page does not list), for 18+ with healthy lifestyle framing. A July 2026 snapshot of the page had neither group. Prescription weight-loss drugs were not part of the change.' },
+      { q: 'What changed in TikTok’s weight management policy in 2026?', a: 'TikTok’s change log dates the supplements change to July 2026, and its Weight Management page (last updated September 2026) now lists weight loss supplements and meal replacement products as possible in the United States and Canada and in a UK and EU group (“select countries”, which the page does not list), for 18+ with healthy lifestyle framing. A snapshot of the page from July 9, 2026 had neither group. Prescription weight-loss drugs were not part of the change.' },
     ],
     sources: [
       { label: 'TikTok: Weight Management and Body Image policy (September 2026)', url: TT_WEIGHT },
@@ -281,7 +288,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     ],
     guidance: [
       'Any disease claim (“treats bloating”, “prevents colds”), not just Meta’s eleven. Under FDA rules only a drug can claim to diagnose, treat, cure or prevent a disease.',
-      'Anabolic steroids, ephedra, HGH or DHEA in the formula. Meta publishes no unsafe-substance list in the standard, so we treat them as out.',
+      'Anabolic steroids, chitosan, comfrey, DHEA, ephedra or HGH in the formula. Meta’s Business Help page names them as examples of unsafe substances, in a list it calls not complete.',
       'Second-person health openers (“Struggling with your thyroid?”). We avoid them as a matter of practice.',
     ],
     requirements: `Target 18+ for every supplement ad. Qualify any time-bound result, keep the landing page’s claims consistent with the ad, and hold substantiation for every health claim before it runs, as the <a href="${FTC_HEALTH}" target="_blank" rel="noopener">FTC’s health products guidance</a> expects. US supplement labels that carry a structure/function claim also need <a href="${FDA_STRUCTURE}" target="_blank" rel="noopener">FDA’s disclaimer</a>.`,
@@ -373,7 +380,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     h1: `Advertising supplements on TikTok: ${Y} policy & claim rules by market`,
     answer: 'TikTok sets supplement rules market by market. Since September 2026 its Weight Management policy lists weight loss supplements as possible in the US, Canada and a UK and EU group, for 18+ with healthy lifestyle framing. Elsewhere it varies: Australia may allow healthcare supplements for 18+, and the Albania market group does not allow dietary supplements.',
     changeNotes: [
-      { kind: 'changed', date: D1, text: 'What changed in September 2026: TikTok’s Weight Management policy now lists weight loss supplements and meal replacements as possible in the US, Canada and most of Europe, 18+ with healthy lifestyle framing.', sources: [{ label: 'TikTok Weight Management policy', url: TT_WEIGHT }] },
+      { kind: 'changed', date: D1, text: 'What changed in mid 2026: TikTok’s Weight Management policy now lists weight loss supplements and meal replacements as possible in the US, Canada and most of Europe, 18+ with healthy lifestyle framing. TikTok’s change log dates the supplements change to July 2026; the policy page is labelled September 2026.', sources: [{ label: 'TikTok change log (July 2026)', url: TT_WEIGHT_JULY }, { label: 'TikTok Weight Management policy', url: TT_WEIGHT }] },
       { kind: 'corrected', date: D1, text: 'The documentation requirements we listed (cGMP certificate, Supplement Facts label, facility registration) come from TikTok Shop’s seller rules, not TikTok’s ads policies.' },
     ],
     certification: 'TikTok’s ads policies name no certification or document pre-approval for supplements in the US, Canada or the UK and EU. Some markets ask for regulator proof instead: the Gulf market group requires proof of approval and certification from local authorities. TikTok Shop has its own seller requirements for supplements, which govern selling in the Shop, not running ads.',
@@ -387,8 +394,8 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     ],
     guidance: [
       'Disease or cure claims in the US. TikTok’s US rules are silent, but FDA allows only drugs to claim to treat, cure or prevent a disease.',
-      'Before and after imagery in the US and Canada. TikTok’s rules there say nothing about it; we leave it out.',
-      'Sexual-health and mental-health claims. The TikTok pages we checked do not address them, so we treat them as high risk.',
+      'Before and after imagery. TikTok’s Misleading and False Content policy bars product comparisons, such as before and after results, that may give viewers a false or distorted impression; we leave it out.',
+      'Sexual-performance claims: TikTok’s Adult Content policy lists products for the enhancement of sexual performance as not allowed. Mental-health claims are high risk too; the supplement pages we checked do not address them.',
     ],
     requirements: 'Weight loss and muscle gain claims must target 18+ and promote a healthy lifestyle, subject to local licensing. Several markets set 18+ for any supplement ad (Australia’s healthcare supplements, for example). Keep the landing page’s claims identical to the ad’s.',
     rejectionReasons: [
@@ -466,15 +473,16 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     platform: 'Google',
     status: 'cert',
     seoTitle: `Telehealth Ads on Google: ${Y} Certification Rules`,
-    metaDescription: `Telehealth prescribing ads on Google need LegitScript first, then Google's Prescription drug services certification. The ${Y} rules, limits and rejections.`,
+    metaDescription: `Telehealth prescribing ads on Google need LegitScript or NABP first, then Google's Prescription drug services certification. The ${Y} rules and limits.`,
     h1: `Advertising telehealth on Google Ads: ${Y} Prescription drug services certification`,
-    answer: 'Telehealth providers that prescribe need two approvals before advertising on Google: LegitScript certification first, then Google’s Prescription drug services certification, applied for at the child-account level. Offering prescription drugs without a prescription is an egregious violation. In 2026 Google opened telemedicine to certified providers in New Zealand and, from August, Spain.',
+    answer: 'Telehealth providers that prescribe need two approvals before advertising on Google: LegitScript certification (or NABP accreditation in the US, Canada and the UK) first, then Google’s Prescription drug services certification, applied for at the child-account level. Offering prescription drugs without a prescription is an egregious violation. In 2026 Google opened telemedicine to certified providers in New Zealand and, from August, Spain.',
     changeNotes: [
+      { kind: 'changed', date: D2, text: 'What changed in November 2026: in the US, Canada and the UK, Google now also accepts telemedicine providers accredited by NABP’s Healthcare Merchant Accreditation Program, as an alternative to LegitScript. Google’s own certification is still needed on top.', sources: [{ label: 'Google update (posted November 4, 2026)', url: G_NABP }] },
       { kind: 'changed', date: D1, text: 'What changed in 2026: Google opened prescription drug services to LegitScript-certified telemedicine providers in New Zealand (April 2026) and Spain (from August 2026), and to certified online pharmacies in India (April 2026). Spain and India still bar prescription drug promotion in ads and landing pages. We also added Google’s 7-day warning for ordinary violations.', sources: [{ label: 'Google update, New Zealand (April 7, 2026)', url: G_NZ }, { label: 'Google update, Spain (July 22, 2026)', url: G_SPAIN }] },
     ],
     certification: `<p>This page owns the certification steps; our other Google rule sheets link here.</p>
 <ol>
-<li><strong>Get LegitScript certification.</strong> Google allows telemedicine providers in the US and Canada if they are accredited by LegitScript’s Healthcare Merchant Certification Program. Online pharmacies in the US and Canada may hold NABP Digital Pharmacy Accreditation.</li>
+<li><strong>Get LegitScript certification, or NABP accreditation.</strong> In the US, Canada and the UK, Google accepts telemedicine providers certified by LegitScript’s Healthcare Merchant Certification Program or, since November 2026, accredited by NABP’s Healthcare Merchant Accreditation Program. Elsewhere, check the country’s row: New Zealand and Spain name LegitScript.</li>
 <li><strong>Apply for Google’s certification</strong> for Prescription drug services, at the child-account level, not the manager (MCC) account.</li>
 <li><strong>Target only permitted locations.</strong> Prescription drug services may be promoted in the 32 locations Google lists, and certified advertisers may bid on prescription drug keywords in 23 listed locations, including the US, Canada, New Zealand and the UK.</li>
 <li><strong>Keep drug names in ads and landing pages to the US, Canada and New Zealand.</strong> Elsewhere, prescription drug terms may not be used for promotion.</li>
@@ -482,21 +490,21 @@ const ALL_AD_POLICIES: AdPolicy[] = [
 <p>Pharmaceutical manufacturers use a separate certification track.</p>`,
     prohibited: [
       'Offering prescription drugs without a prescription (egregious: suspension on detection, without warning)',
-      'Promoting prescription drug services without LegitScript and Google certification',
+      'Promoting prescription drug services without LegitScript (or NABP) and Google certification',
       'Opioid promotion, outside narrow exceptions',
       'Promoting speculative or experimental treatments',
       'Prescription drug promotion in ads or landing pages outside the US, Canada and New Zealand, including Spain and India',
     ],
     requirements: 'Identify the certified entity, gate every prescription behind a genuine licensed consult, and offer no way to buy a prescription drug without a prescription. Google says it errs on the side of caution with landing pages that link to, or appear to facilitate, online prescriptions, so audit every page the ad can reach. Non-promotional uses of drug terms, such as regulatory warnings, are permitted.',
     rejectionReasons: [
-      'Promoting prescription services without LegitScript and Google certification',
+      'Promoting prescription services without LegitScript (or NABP) and Google certification',
       'Any path to a prescription drug without a prescription',
       'Targeting a location outside Google’s permitted list',
       'Keyword-targeting a prescription drug term without certification',
       'Opioid promotion outside Google’s narrow exceptions',
     ],
-    enforcement: 'Google runs two speeds. Ordinary violations of the Prescription drug services policy come with a warning at least 7 days before the account is suspended. Offering prescription drugs without a prescription is egregious: Google suspends the account on detection, without prior warning. Keep LegitScript current as well, because Google’s telemedicine rule requires both certifications and a lapse puts the account outside the policy.',
-    howToComply: 'Complete LegitScript, then Google’s Prescription drug services certification at the child-account level; restrict targeting to permitted locations; advertise the service and condition rather than drug names outside the US, Canada and New Zealand; keep drug names off keywords unless certified; and route every prescription through a real licensed-consult flow.',
+    enforcement: 'Google runs two speeds. Ordinary violations of the Prescription drug services policy come with a warning at least 7 days before the account is suspended. Offering prescription drugs without a prescription is egregious: Google suspends the account on detection, without prior warning. Keep LegitScript or NABP current as well, because Google’s telemedicine rule requires that accreditation plus its own certification and a lapse puts the account outside the policy.',
+    howToComply: 'Complete LegitScript (or NABP), then Google’s Prescription drug services certification at the child-account level; restrict targeting to permitted locations; advertise the service and condition rather than drug names outside the US, Canada and New Zealand; keep drug names off keywords unless certified; and route every prescription through a real licensed-consult flow.',
     sections: [
       {
         id: 'markets-2026',
@@ -512,7 +520,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
       },
     ],
     faq: [
-      { q: 'What certification do I need to advertise telehealth on Google?', a: 'LegitScript certification first, then Google’s Prescription drug services certification, applied for at the child-account level rather than the manager account. Pharmaceutical manufacturers use a separate track. Prescription service ads cannot run until both are in place.' },
+      { q: 'What certification do I need to advertise telehealth on Google?', a: 'LegitScript certification first (or, in the US, Canada and the UK since November 2026, NABP’s Healthcare Merchant Accreditation), then Google’s Prescription drug services certification, applied for at the child-account level rather than the manager account. Pharmaceutical manufacturers use a separate track. Prescription service ads cannot run until both are in place.' },
       { q: 'Can I advertise online prescriptions on Google Search?', a: 'Only as a certified provider, with a genuine licensed consult before any prescription and no way to buy without one. Google treats offering prescription drugs without a prescription as egregious and suspends accounts on detection, without warning.' },
       { q: 'Can telehealth providers advertise in New Zealand or Spain on Google?', a: 'Yes, with conditions. Since April 2026, telemedicine providers with LegitScript and Google certification may promote prescription drug services in New Zealand. From August 2026 Spain is open too, but ads and landing pages there may not promote prescription drugs, and Google’s Prescription drug services location list does not include Spain.' },
     ],
@@ -594,7 +602,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     guidance: [
       'Naming testosterone, showing vials or needles, or promising a prescription from an uncertified account.',
       '“Do you have low T?” and other symptom questions aimed at the viewer.',
-      'Steroid, HGH or “get jacked” muscle-building positioning. With no published unsafe-substance list, we keep well clear of it.',
+      'Steroid, HGH or “get jacked” muscle-building positioning. Meta’s Business Help page names anabolic steroids, DHEA and HGH among its examples of unsafe substances.',
     ],
     requirements: 'If you promote the prescription, include a disclaimer to consult a licensed health professional or obtain a valid prescription. We recommend sending traffic to an educational landing page that handles patient data under HIPAA, with the clinical qualification done after the click.',
     rejectionReasons: [
@@ -623,13 +631,13 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     platform: 'Google',
     status: 'cert',
     seoTitle: `TRT & Testosterone Ads on Google: ${Y} Policy Rules`,
-    metaDescription: 'Testosterone drug keywords on Google need certification, Rx equivalence claims are banned, and TRT prescribing ads need LegitScript plus Google certification.',
+    metaDescription: 'Testosterone drug keywords on Google need certification, Rx equivalence claims are banned, and TRT prescribing ads need LegitScript or NABP plus Google.',
     h1: `Advertising TRT on Google Ads: ${Y} certification & restricted-term rules`,
-    answer: 'Testosterone drug names such as Depo-Testosterone and AndroGel are on Google’s prescription drug term list: they can appear in US, Canadian and New Zealand ads, but keyword-targeting them needs certification. Clinics that prescribe need LegitScript plus Google certification. Boosters that claim prescription-drug equivalence, and listed products such as superdrol, are banned.',
+    answer: 'Testosterone drug names such as Depo-Testosterone and AndroGel are on Google’s prescription drug term list: they can appear in US, Canadian and New Zealand ads, but keyword-targeting them needs certification. Clinics that prescribe need LegitScript (or NABP) plus Google certification. Boosters that claim prescription-drug equivalence, and listed products such as superdrol, are banned.',
     changeNotes: [
       { kind: 'corrected', date: D1, text: 'Google bans testosterone boosters that claim prescription-drug equivalence or contain listed substances, not boosters as a category. Testosterone’s controlled-substance status is a DEA classification, not a Google rule.', sources: [{ label: 'Google: Unapproved substances', url: G_UNAPPROVED }] },
     ],
-    certification: `Prescribing TRT online needs LegitScript and then Google’s Prescription drug services certification (the steps are on our ${TELEHEALTH_ON_GOOGLE}). Separately, Google’s prescription drug term list includes Depo-Testosterone and AndroGel. The list is non-exhaustive and does not say whether the bare word “testosterone” counts, so our guidance is to treat it as a drug term in keywords. Under US federal law testosterone is a <a href="${CFR_SCHEDULE_III}" target="_blank" rel="noopener">Schedule III controlled substance</a>; that is a DEA classification, not a Google rule.`,
+    certification: `Prescribing TRT online needs LegitScript (or NABP accreditation) and then Google’s Prescription drug services certification (the steps are on our ${TELEHEALTH_ON_GOOGLE}). Separately, Google’s prescription drug term list includes Depo-Testosterone and AndroGel. The list is non-exhaustive and does not say whether the bare word “testosterone” counts, so our guidance is to treat it as a drug term in keywords. Under US federal law testosterone is a <a href="${CFR_SCHEDULE_III}" target="_blank" rel="noopener">Schedule III controlled substance</a>; that is a DEA classification, not a Google rule.`,
     prohibited: [
       'Keyword-targeting testosterone drug terms (such as Depo-Testosterone or AndroGel) without certification',
       'Prescription drug terms in ads or landing pages for campaigns outside the US, Canada and New Zealand',
@@ -646,7 +654,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     requirements: 'Gate any prescription behind a licensed medical evaluation, identify the certified entity, and provide no way to buy testosterone without a prescription. Testimonials that claim specific results need a visible disclaimer that results can vary.',
     rejectionReasons: [
       'Testosterone drug terms in keywords without certification',
-      'Online prescribing without LegitScript and Google certification',
+      'Online prescribing without LegitScript (or NABP) and Google certification',
       'Booster claims of prescription-drug equivalence',
       'Listed unapproved products on the landing page',
       'Health-based personalized targeting',
@@ -654,7 +662,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     enforcement: 'Search accounts run many responsive ad variants, so one drug term in a shared headline or keyword list can show up as a batch of disapprovals rather than one. Under the Prescription drug services policy Google warns at least 7 days before suspending an account; offering a prescription drug without a prescription is egregious and suspended on detection, without warning.',
     howToComply: 'Certify if you prescribe (LegitScript, then Google); keep any ad that names a drug in US, Canadian or New Zealand campaigns; bid on condition and service terms (“low testosterone treatment”, “men’s health clinic”) unless certified; gate behind a licensed consult and labs; and sell over-the-counter boosters on their ingredients, never as a prescription alternative.',
     faq: [
-      { q: 'Can I run Google Search ads for a TRT clinic?', a: 'Yes. Prescribing needs LegitScript and Google certification, testosterone drug keywords need certification, and drug names can appear in ads only for the US, Canada and New Zealand. Most clinics bid on condition and service terms, such as “low testosterone treatment”, gated behind a licensed consult.' },
+      { q: 'Can I run Google Search ads for a TRT clinic?', a: 'Yes. Prescribing needs LegitScript (or NABP) and Google certification, testosterone drug keywords need certification, and drug names can appear in ads only for the US, Canada and New Zealand. Most clinics bid on condition and service terms, such as “low testosterone treatment”, gated behind a licensed consult.' },
       { q: 'Are over-the-counter testosterone boosters advertisable on Google?', a: 'Boosters as a category are not banned. Google disapproves products that imply they are as effective as a prescription drug or controlled substance, products on its unapproved list (such as superdrol and M-Drol), and DHEA outside US-targeted campaigns.' },
     ],
     sources: [
@@ -724,11 +732,12 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     platform: 'Meta',
     status: 'allowed',
     seoTitle: `Botox & Med Spa Ads on Meta: ${Y} Policy | AdBoost Health`,
-    metaDescription: 'Meta now allows before and after images for cosmetic procedures like fillers and injectables, 18+ only. What changed in July 2026 and what still gets rejected.',
+    metaDescription: 'Meta allows before and after images for cosmetic procedures, 18+, and in July 2026 dropped its side-by-side ban for wrinkle treatment. What gets rejected.',
     h1: `Advertising a med spa on Meta: ${Y} rules after the July before-and-after change`,
-    answer: 'Since July 2026, Meta lets med spa and cosmetic procedure ads show before and after transformations, including for dermal fillers and injectable treatments, as long as they target 18+. What still gets rejected: statements of inferiority about appearance, timed results without a qualifier, and weight-loss injections without LegitScript certification and Meta authorization.',
+    answer: 'Meta lets med spa and cosmetic procedure ads show before and after transformations to people 18 and older, and in July 2026 it deleted its ban on side-by-side comparisons for wrinkle treatments such as Botox and dermal fillers. What still gets rejected: statements of inferiority about appearance, timed results without a qualifier, and weight-loss injections without LegitScript certification and Meta authorization.',
     changeNotes: [
-      { kind: 'changed', date: D1, text: 'What changed in July 2026: Meta removed its ban on side-by-side before and after images for wrinkle treatments such as Botox and dermal fillers, and now allows before and after transformation for cosmetic procedures, 18+ only.', sources: [{ label: 'Meta Health and Wellness standard, change log', url: MHW }] },
+      { kind: 'corrected', date: D2, text: 'This page said the July 2026 change first allowed before and after images for cosmetic procedures. Meta’s change log shows that line was already there; what it deleted was the side-by-side ban for wrinkle treatments and for weight loss.', sources: [{ label: 'Meta Health and Wellness standard, change log', url: MHW }] },
+      { kind: 'changed', date: D1, text: 'What changed in July 2026: Meta removed its ban on side-by-side before and after images for wrinkle treatments such as Botox and dermal fillers. Before and after transformation for cosmetic procedures is allowed for 18+ only.', sources: [{ label: 'Meta Health and Wellness standard, change log', url: MHW }] },
     ],
     certification: 'None for cosmetic procedures. Meta lists dermal fillers, skin rejuvenation treatments, injectable treatments, chemical peels, micro-needling and non-ablative laser treatments as allowed for 18+. Weight-loss injections are different: Meta routes prescription weight-loss products to its Drugs and Pharmaceuticals rules (LegitScript, Meta authorization, US, Canada or New Zealand, 18+). Meta does not say whether naming Botox in a med spa ad counts as promoting a prescription drug.',
     prohibited: [
@@ -750,7 +759,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     enforcement: 'Since the July 2026 rewrite the trigger is the words, not the photos. A before and after carousel can now run for 18+, but an opener such as “Hate your double chin?” is a question that attacks a body part, which the Health and Wellness standard now bans explicitly. The other trap is the menu: a weight-loss injection offer moves those ads under Meta’s prescription drug rules.',
     howToComply: 'Show real results with before and after images targeted 18+, write about the treatment and the outcome rather than the viewer’s flaws, qualify any time-bound result, use generic treatment names unless authorized, and run weight-loss injections in a separate, certified campaign.',
     faq: [
-      { q: 'Can a med spa run before/after ads on Meta?', a: 'Yes, since July 2026. Meta’s Health and Wellness standard now allows cosmetic products, procedures and surgeries “depicting before and after transformation”, and lists dermal fillers and injectable treatments as allowed, for audiences 18 and older. The ad still cannot attack the viewer’s appearance or promise timed results without a qualifier.' },
+      { q: 'Can a med spa run before/after ads on Meta?', a: 'Yes, to people 18 and older. Meta’s Health and Wellness standard allows cosmetic products, procedures and surgeries “depicting before and after transformation”, deleted its side-by-side ban for wrinkle treatments in July 2026, and lists dermal fillers and injectable treatments as allowed. The ad still cannot attack the viewer’s appearance or promise timed results without a qualifier.' },
       { q: 'Can I name Botox in a Meta ad?', a: 'Meta’s standards do not say. Health and Wellness allows “injectable treatments” for 18+, and Drugs and Pharmaceuticals gates the promotion of prescription drugs, but neither says whether a med spa naming Botox is promoting a prescription drug. Until Meta does, we use generic terms such as “wrinkle relaxer”.' },
     ],
     sources: [
@@ -768,11 +777,11 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     seoTitle: `Botox & Med Spa Ads on Google: ${Y} Policy Rules`,
     metaDescription: 'Med spa ads can run on Google as local healthcare, but Botox, Dysport and Xeomin are restricted drug terms and improbable outcome claims get disapproved.',
     h1: `Advertising a med spa on Google Ads: ${Y} keyword, claim & certification rules`,
-    answer: 'Med spa services can run on Google as local healthcare. Botox, botulinum toxin, Dysport and Xeomin are on Google’s prescription drug term list, so keyword-targeting them needs certification. Dermal fillers are FDA-regulated medical devices and are not on that list. Improbable results get disapproved, and weight-loss injections need LegitScript plus Google certification.',
+    answer: 'Med spa services can run on Google as local healthcare. Botox, botulinum toxin, Dysport and Xeomin are on Google’s prescription drug term list, so keyword-targeting them needs certification. Dermal fillers are FDA-regulated medical devices and are not on that list. Improbable results get disapproved, and weight-loss injections need LegitScript or NABP plus Google certification.',
     changeNotes: [
       { kind: 'corrected', date: D1, text: 'Botox, Dysport and Xeomin are on Google’s prescription drug term list. Dermal fillers are FDA-regulated medical devices and are not on that list.', sources: [{ label: 'Google: Prescription drug term list', url: G_TERM_LIST }, { label: 'FDA: Dermal fillers', url: FDA_FILLERS }] },
     ],
-    certification: `None for cosmetic services such as facials, laser or microneedling. Botox, botulinum toxin, Dysport and Xeomin are prescription drug terms: in the US, Canada and New Zealand they may appear in ads and landing pages, but keyword-targeting them requires certification. FDA classes dermal fillers as medical device implants, and no filler brand (Juvederm, Restylane, Radiesse, Sculptra) is on Google’s term list. Any prescribing or dispensing offer, such as weight-loss injections, needs LegitScript and Google’s Prescription drug services certification (steps on our ${TELEHEALTH_ON_GOOGLE}).`,
+    certification: `None for cosmetic services such as facials, laser or microneedling. Botox, botulinum toxin, Dysport and Xeomin are prescription drug terms: in the US, Canada and New Zealand they may appear in ads and landing pages, but keyword-targeting them requires certification. FDA classes dermal fillers as medical device implants, and no filler brand (Juvederm, Restylane, Radiesse, Sculptra) is on Google’s term list. Any prescribing or dispensing offer, such as weight-loss injections, needs LegitScript (or NABP accreditation) and Google’s Prescription drug services certification (steps on our ${TELEHEALTH_ON_GOOGLE}).`,
     prohibited: [
       'Keyword-targeting Botox, botulinum toxin, Dysport or Xeomin without certification',
       'Prescription drug terms in ads or landing pages for campaigns outside the US, Canada and New Zealand',
@@ -783,7 +792,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     ],
     guidance: [
       'Second-person flaw copy (“your acne scars”). The Google pages we checked do not address it; we avoid it.',
-      'Before and after galleries. Google’s pages do not mention them; we give them the same “results vary” disclaimer Google requires for result testimonials.',
+      'Before and after galleries. Google’s clickbait policy does not allow “before and after” images that promote significant alterations to the human body; keep them out of ads, and give result testimonials the visible “results vary” disclaimer Google requires.',
     ],
     requirements: 'Landing pages must match the ad, show the clinic’s real credentials and offer no prescription path unless certified. If you guarantee a result, publish a clear refund policy; if a testimonial claims a specific result, add a visible disclaimer that results can vary.',
     rejectionReasons: [
@@ -798,7 +807,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     faq: [
       { q: 'Can I bid on “Botox” as a keyword for my med spa?', a: 'Only with certification. Botox is on Google’s prescription drug term list: promotional use in ads and landing pages is limited to the US, Canada and New Zealand, and keyword-targeting it requires certification. Most med spas bid on treatment terms (“wrinkle relaxer”, “forehead lines treatment”) instead.' },
       { q: 'Are filler brand names restricted on Google?', a: 'Not as prescription drug terms. FDA classes dermal fillers as medical device implants, and no filler brand appears on Google’s prescription drug term list. The claim rules still apply: no improbable results, a refund policy behind any guarantee, and a “results vary” disclaimer on result testimonials.' },
-      { q: 'Do med spas need LegitScript to advertise on Google?', a: 'Not for cosmetic services like facials, laser or microneedling. The requirement starts when the offer involves prescribing or dispensing, most often weight-loss injections, which need LegitScript and then Google’s Prescription drug services certification.' },
+      { q: 'Do med spas need LegitScript to advertise on Google?', a: 'Not for cosmetic services like facials, laser or microneedling. The requirement starts when the offer involves prescribing or dispensing, most often weight-loss injections, which need LegitScript (or NABP accreditation) and then Google’s Prescription drug services certification.' },
     ],
     sources: [
       { label: 'Google: Restricted drug terms', url: G_TERMS },
@@ -816,29 +825,30 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     platform: 'TikTok',
     status: 'restricted',
     seoTitle: `Med Spa & Botox Ads on TikTok: ${Y} Rules by Market`,
-    metaDescription: 'TikTok may allow cosmetic clinic ads like fillers in the US and Canada for 18+, bans them in Australia and NZ, and lists Botox as not allowed in the UK and EU.',
+    metaDescription: 'TikTok may allow cosmetic clinic ads in the US and Canada for 18+, bans them in Australia and NZ, and lists Botox as not allowed in the UK and parts of Europe.',
     h1: `Advertising a med spa on TikTok: ${Y} cosmetic-procedure ad rules`,
-    answer: 'TikTok sets cosmetic clinic rules by market. In the US and Canada, ads may be allowed for 18+, with fillers and microdermabrasion as examples. Australia, New Zealand and several other markets do not allow cosmetic clinic ads. In the UK and EU, aesthetic treatments need a TikTok sales representative’s permission, and Botox is listed as not allowed.',
+    answer: 'TikTok sets cosmetic clinic rules by market. In the US and Canada, ads may be allowed for 18+, with fillers and microdermabrasion as examples. Australia, New Zealand and several other markets do not allow cosmetic clinic ads. In the UK and many other European markets, aesthetic treatments need a TikTok sales representative’s permission, and Botox is listed as not allowed.',
     changeNotes: [
-      { kind: 'changed', date: D1, text: 'What changed in September 2026: TikTok’s Weight Management policy now lists weight loss supplements, meal replacements and (through a sales representative) weight loss surgical procedures as possible in the US and Canada. Weight management is not a banned category there.', sources: [{ label: 'TikTok Weight Management policy', url: TT_WEIGHT }] },
-      { kind: 'corrected', date: D1, text: 'TikTok’s US and Canada rules allow cosmetic clinic ads such as fillers for 18+ and say nothing about before and after images; the before and after limit and the Botox exclusion apply in listed European markets.', sources: [{ label: 'TikTok Healthcare and Pharmaceuticals policy', url: TT_HEALTH }] },
+      { kind: 'changed', date: D1, text: 'What changed in mid 2026 (TikTok’s change log dates the supplements part to July, the policy page is labelled September): TikTok’s Weight Management policy now lists weight loss supplements, meal replacements and (through a sales representative) weight loss surgical procedures as possible in the US and Canada. Weight management is not a banned category there.', sources: [{ label: 'TikTok Weight Management policy', url: TT_WEIGHT }] },
+      { kind: 'corrected', date: D2, text: 'This page said TikTok’s US and Canada rules are silent on before and after images. TikTok’s March 2026 notice bars imagery that exaggerates results in cosmetic surgery ads there, asks for a sales representative’s permission and disclosure of risks and recovery times, and its Misleading and False Content policy covers comparisons that may mislead.', sources: [{ label: 'TikTok cosmetic surgery notice (March 2026)', url: TT_SURGERY }, { label: 'TikTok Misleading and False Content policy', url: TT_MISLEADING }] },
+      { kind: 'corrected', date: D1, text: 'TikTok’s US and Canada rules allow cosmetic clinic ads such as fillers for 18+; the before and after limit and the Botox exclusion apply in listed European markets.', sources: [{ label: 'TikTok Healthcare and Pharmaceuticals policy', url: TT_HEALTH }] },
     ],
     certification: 'No LegitScript requirement. In the US and Canada, cosmetic clinics may be allowed with 18+ targeting; Canada adds that certifications from local regulators may be required. In the UK and EU group, advertisers must work with a TikTok sales representative to confirm eligibility and get permission. Australia, New Zealand, Belgium, Estonia, Pakistan, Turkey and the Albania market group list cosmetic clinics as not allowed.',
     prohibited: [
       'Cosmetic clinic ads in Australia, New Zealand, Belgium, Estonia, Pakistan, Turkey and the Albania market group',
-      'Botox in the UK and EU group (listed as not allowed for aesthetic treatments)',
+      'Botox in the UK and listed European markets (not allowed for aesthetic treatments)',
       'In the UK and EU: misleading or exaggerated claims, unsafe or exploitative messaging, prohibited testimonials, and before and after imagery where restricted',
       'Targeting under-18s in any market that allows cosmetic clinic ads',
       'Body contouring sold with unrealistic, effortless or guaranteed weight-loss claims (Weight Management policy)',
     ],
     guidance: [
-      'Before and after content in the US and Canada. TikTok’s rows there are silent on it; we treat it as reviewable, not safe.',
+      'Before and after content. TikTok’s March 2026 notice bars imagery that “exaggerates results” in US and Canada cosmetic surgery ads, and its Misleading and False Content policy covers every market; we treat it as reviewable, not safe.',
       'Toxin brand names in US and Canada creative. The US cosmetic clinic row does not mention Botox, and prescription medicine needs regulator proof, so we use generic descriptors.',
     ],
     requirements: '18+ targeting in every market that allows the category, and a sales representative’s permission first in the UK and EU. Keep claims qualified, avoid graphic procedure footage, and make sure the landing page promises nothing the ad could not.',
     rejectionReasons: [
       'Running in a market that does not allow cosmetic clinic ads',
-      'Botox in creative targeted to the UK or EU',
+      'Botox in creative targeted to the UK or the listed European markets',
       'No sales representative permission for UK or EU aesthetic treatments',
       'Under-18 targeting',
       'Before and after imagery in a market that restricts it',
@@ -846,7 +856,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     enforcement: 'Expansion is where med spa ads fail: creative approved for a US audience can be rejected when targeting adds the UK, the EU or Australia, because the market rows differ on the category itself, on Botox and on before and after imagery. Body contouring framed as weight loss also brings in the Weight Management policy, which since September 2026 allows some weight-loss offers in the US and Canada but still bars unrealistic, effortless or guaranteed results.',
     howToComply: 'Lead with the experience and the consult: treatment-room content, practitioner credibility, “what a visit looks like” and generic treatment descriptors rather than toxin brands. Target 18+, check each market’s row before expanding, get sales representative permission for the UK and EU, and keep body contouring away from unrealistic weight-loss promises.',
     faq: [
-      { q: 'Can I show before/after results in TikTok ads for my med spa?', a: 'It depends on the market. TikTok’s US and Canada cosmetic clinic rows say nothing about before and after imagery. Its UK and EU aesthetic treatments row bars it “where restricted” without listing where, and several Gulf and other market groups bar before and after comparisons for some health products. Check each market before you run it.' },
+      { q: 'Can I show before/after results in TikTok ads for my med spa?', a: 'Only with care, and it depends on the market. TikTok’s Misleading and False Content policy bars before and after comparisons that may give a false or distorted impression, and its March 2026 notice for US and Canada cosmetic surgery ads bars imagery that “exaggerates results”. Its UK and EU aesthetic treatments row bars it “where restricted” without listing where, and several Gulf and other market groups bar before and after comparisons for some health products. Check each market before you run it.' },
       { q: 'What age targeting do med spa ads need on TikTok?', a: '18+ in every market that allows cosmetic clinic ads. Australia, New Zealand and several other markets do not allow the category at all, and the UK and EU need a sales representative’s permission first.' },
     ],
     sources: [

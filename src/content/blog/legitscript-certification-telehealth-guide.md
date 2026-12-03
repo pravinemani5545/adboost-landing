@@ -3,7 +3,7 @@ title: "LegitScript Certification for Telehealth Advertising: The 2026 Guide"
 seoTitle: "LegitScript Telehealth Certification (2026) | AdBoost Health"
 description: "What LegitScript certification costs, how long it takes, and which Meta and Google telehealth ads require it in 2026, with links to each platform's own steps."
 pubDate: 2026-05-15
-updatedDate: 2026-10-30
+updatedDate: 2026-12-03
 author: "Amir Salihovic"
 authorTitle: "Co-Founder & CEO, AdBoost Health"
 tags: ["telehealth", "compliance", "LegitScript", "Google ads", "Meta ads"]
@@ -32,7 +32,7 @@ diagrams:
       - label: "Google"
         href: "/advertising/telehealth-on-google/"
         cells:
-          - { text: "Required", level: accent, note: "Telemedicine providers offering prescription drug services must be \"accredited by LegitScript's Healthcare Merchant Certification Program\"" }
+          - { text: "Required", level: accent, note: "Telemedicine providers offering prescription drug services need LegitScript or, in the US, Canada and the UK since November 2026, NABP Healthcare Merchant Accreditation" }
           - { text: "Required", level: accent }
           - null
       - label: "TikTok"
@@ -62,7 +62,7 @@ Meta and Google require it for prescription telehealth and online pharmacy adver
 | Platform | When LegitScript is required | What else you need |
 |---|---|---|
 | Meta | "Meta requires online pharmacies and telehealth providers to be actively certified with LegitScript" to promote prescription drugs. Ads that "Promote telehealth services generally" need no written authorization | Meta authorization, targeting only the US, Canada or New Zealand, 18+ ([Meta Drugs and Pharmaceuticals](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/drugs-pharmaceuticals/)) |
-| Google | Telemedicine providers offering prescription drug services must be "accredited by LegitScript's Healthcare Merchant Certification Program" | Google's own certification as well ([Google healthcare and medicines](https://support.google.com/adspolicy/answer/176031)) |
+| Google | Telemedicine providers offering prescription drug services need LegitScript or, in the US, Canada and the UK [since November 2026](https://support.google.com/adspolicy/answer/18794834), NABP Healthcare Merchant Accreditation | Google's own certification as well ([Google healthcare and medicines](https://support.google.com/adspolicy/answer/176031)) |
 | TikTok | Not named for telehealth. US online pharmacy ads need proof of certification from a third-party body "such as the National Association of Boards of Pharmacy (NABP) or LegitScript, or regional equivalent" | Prescription drug ads may be allowed in the US and Canada only with regulator approval and 18+ ([TikTok Healthcare and Pharmaceuticals](https://ads.tiktok.com/help/article/tiktok-ads-policy-healthcare-pharmaceuticals)) |
 
 ## Who actually needs LegitScript certification?
@@ -102,7 +102,7 @@ Use LegitScript's [website certification status tool](https://www.legitscript.co
 
 ## Is LegitScript the same as Google's own certification?
 
-No. On Google, LegitScript comes first and Google's own Prescription drug services certification second; the steps, and Google's 2026 market changes for telemedicine, are on our [telehealth on Google](/advertising/telehealth-on-google/) page. On Meta, the pair you need is LegitScript plus Meta's authorization.
+No. On Google, LegitScript (or NABP accreditation in the US, Canada and the UK) comes first and Google's own Prescription drug services certification second; the steps, and Google's 2026 market changes for telemedicine, are on our [telehealth on Google](/advertising/telehealth-on-google/) page. On Meta, the pair you need is LegitScript plus Meta's authorization.
 
 ## How to sequence certification so it doesn't cost you a launch
 

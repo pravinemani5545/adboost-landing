@@ -46,7 +46,7 @@ const META_STD: Record<string, CertFlow> = {
     ],
   },
   'glp-1-on-google': {
-    caption: 'A provider that prescribes or dispenses GLP-1s needs LegitScript first and then Google’s certification; you must be certified to keyword-target prescription drug terms. The steps are on the telehealth on Google sheet.',
+    caption: 'A provider that prescribes or dispenses GLP-1s needs LegitScript first (or, in the US, Canada and the UK, NABP accreditation) and then Google’s certification; you must be certified to keyword-target prescription drug terms. The steps are on the telehealth on Google sheet.',
     nodes: [
       { label: 'LegitScript first', sub: 'A provider that prescribes or dispenses GLP-1s' },
       { label: 'Then Google’s certification', href: STEPS },
@@ -54,9 +54,9 @@ const META_STD: Record<string, CertFlow> = {
     ],
   },
   'trt-on-google': {
-    caption: 'Prescribing TRT online needs LegitScript and then Google’s Prescription drug services certification. The steps are on the telehealth on Google sheet.',
+    caption: 'Prescribing TRT online needs LegitScript (or NABP accreditation) and then Google’s Prescription drug services certification. The steps are on the telehealth on Google sheet.',
     nodes: [
-      { label: 'LegitScript' },
+      { label: 'LegitScript (or NABP accreditation)' },
       { label: 'Then Google’s Prescription drug services certification', href: STEPS },
       { label: 'Prescribing TRT online', tone: 'ok' },
     ],
@@ -64,7 +64,7 @@ const META_STD: Record<string, CertFlow> = {
   'telehealth-on-google': {
     caption: 'The four certification steps below, in order.',
     nodes: [
-      { label: 'Get LegitScript certification', sub: 'LegitScript’s Healthcare Merchant Certification Program' },
+      { label: 'Get LegitScript certification, or NABP accreditation', sub: 'LegitScript’s Healthcare Merchant Certification Program' },
       { label: 'Apply for Google’s certification', sub: 'At the child-account level, not the manager (MCC) account' },
       { label: 'Target only permitted locations', sub: 'The 32 locations Google lists' },
       { label: 'Keep drug names in ads and landing pages to the US, Canada and New Zealand', tone: 'ok' },

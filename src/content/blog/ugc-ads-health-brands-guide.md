@@ -5,7 +5,7 @@ description: "Get compliant UGC that converts: creator sourcing, claims-safe bri
 ctaHeading: "Is your UGC pipeline a risk?"
 ctaText: "Book a free 30-min call: we audit your creative pipeline and send a written plan, work together or not."
 pubDate: 2026-07-24
-updatedDate: 2026-07-28
+updatedDate: 2026-12-03
 author: "Amir Salihovic"
 authorTitle: "Co-Founder, AdBoost Health"
 tags: ["UGC", "creative strategy", "compliance", "health brands", "Meta ads"]
@@ -46,7 +46,7 @@ Give creators a claims allowlist, a banned-phrases list, and a loose story struc
 |---|---|
 | "Cures/treats insomnia" | "Supports restful sleep" |
 | "Clinically proven" (unsubstantiated) | "Formulated with studied ingredients" |
-| "Guaranteed results" | "Here's my experience. Results vary" |
+| "Guaranteed results" | "Here's my experience", told truthfully, with the typical result stated clearly beside it (US endorsement guides say a bare ["results not typical" style line](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255/section-255.2) is unlikely to be enough) |
 | "If you're overweight…" | "If more energy is your goal…" | For prescription-adjacent brands, drug names stay out of creator mouths entirely; the reasons are covered in our [GLP-1 advertising compliance playbook](/blog/glp1-advertising-compliance-2026/).
 
 **Story structure, loose script.** Brief the arc (problem, discovery, experience, outcome-framed-as-personal) and let the creator's own words carry it. Scripted UGC dies in the auction; briefed UGC scales.

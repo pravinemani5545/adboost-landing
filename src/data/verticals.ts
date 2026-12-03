@@ -90,7 +90,7 @@ const ALL_VERTICALS: Vertical[] = [
     lede: 'Paid acquisition built for telehealth economics: LTV:CAC and payback by sub-vertical, with the creative volume it actually takes to hold your benchmark.',
     summary: 'AdBoost Health is a telehealth marketing agency. We run paid acquisition for telehealth brands: Google for active demand, Meta to create it, and condition-specific quiz funnels that turn visits into memberships, measured on LTV:CAC.',
     painPoint: 'Most telehealth brands quote consult CAC as if it were paying-patient CAC, and starve their ad account of the 30–60 fresh creatives a month it takes to stay efficient.',
-    adLandmine: 'Prescription and “Rx” language, personal-health targeting, and HIPAA-adjacent claims. Google requires LegitScript certification for telehealth/pharmacy advertisers.',
+    adLandmine: 'Prescription and “Rx” language, personal-health targeting, and HIPAA-adjacent claims. Google requires LegitScript (or, in the US, Canada and the UK, NABP) for telehealth prescribing ads.',
     proofLine: 'Built a telehealth acquisition engine from a cold start to $1.6M in 90 days.',
     serviceDesc: 'Paid media, creative, CRO, and attribution for telehealth and virtual-care brands.',
     cacDisplay: '$150–$500',
@@ -110,7 +110,7 @@ const ALL_VERTICALS: Vertical[] = [
     costDriver: 'State-by-state prescriber availability creates artificial scarcity that distorts auctions, and holding benchmark CAC requires 30–60 fresh ads/month; running 5–10 runs 40–80% over.',
     faq: [
       { q: 'What is a good CAC for a telehealth brand?', a: 'It depends heavily on sub-vertical: ED runs $70–$140, hair loss $90–$170, GLP-1 $180–$400, and mental health $200–$400. Across the board, aim for an LTV:CAC of at least 3:1 and payback under 12 months.' },
-      { q: 'Do I need LegitScript certification to run telehealth ads?', a: 'For prescription services, yes. On Google, telemedicine providers that prescribe need LegitScript certification and then Google’s own certification. On Meta, telehealth providers need LegitScript and Meta’s authorization to promote prescription drugs, while ads that promote telehealth services generally need no authorization. Certification and a policy review before launch prevent the account disruptions that wreck telehealth CAC.' },
+      { q: 'Do I need LegitScript certification to run telehealth ads?', a: 'For prescription services, yes. On Google, telemedicine providers that prescribe need LegitScript certification (or NABP accreditation in the US, Canada and the UK) and then Google’s own certification. On Meta, telehealth providers need LegitScript and Meta’s authorization to promote prescription drugs, while ads that promote telehealth services generally need no authorization. Certification and a policy review before launch prevent the account disruptions that wreck telehealth CAC.' },
     ],
     sources: [
       { label: 'Telehealth Media', url: 'https://telehealthmedia.com/blog/telehealth-paid-social/telehealth-patient-acquisition-cost' },
@@ -204,7 +204,7 @@ const ALL_VERTICALS: Vertical[] = [
     lede: 'Acquisition for peptide-therapy clinics and brands, a high-LTV, high-compliance category where a diversified funnel beats a fragile single-channel paid play.',
     summary: 'AdBoost Health is a peptide marketing agency. We build acquisition for peptide therapy clinics and brands: education-led content and expert creators, a prescriber-gated funnel, and refill-driven retention, with paid ads where they fit.',
     painPoint: 'Marketing eats ~60% of revenue in many peptide clinics today, often concentrated on one paid channel that shares TRT’s ad-policy minefield.',
-    adLandmine: 'Peptides like BPC-157 face the same ad-policy restrictions as hormones, plus FDA compounding/regulatory scrutiny of the products themselves. Health claims are high-risk.',
+    adLandmine: 'Peptides like BPC-157 fall under the prescription and unsafe-substance rules of every ad platform, plus FDA scrutiny of compounding and of the claims themselves. Health claims are high-risk.',
     proofLine: 'Restructured a peptide clinic’s funnel to cut marketing from 60% toward 40% of revenue.',
     serviceDesc: 'Acquisition, consultation-funnel, and retention marketing for peptide-therapy brands.',
     cacDisplay: '~$200–$400+',
@@ -239,7 +239,7 @@ const ALL_VERTICALS: Vertical[] = [
     lede: 'Paid acquisition for med spas and aesthetics clinics, where Google intent is expensive, Meta is cheap but noisy, and show-rate, not lead volume, is the number that matters.',
     summary: 'AdBoost Health is a med spa marketing agency. We run paid acquisition for med spas and aesthetics clinics: Google Search for local intent, Meta for demand, consult-first offers with fast follow-up, and memberships that monetize re-treatment.',
     painPoint: 'Leaning on Meta lead-forms alone floods you with junk leads; the metric that actually pays rent is booked-and-showed appointments.',
-    adLandmine: 'Since July 2026, Meta allows before-and-after images for cosmetic procedures, injectables included, for 18+ audiences, but still bans statements that attack how someone looks. Google treats Botox, Dysport and Xeomin as restricted prescription drug terms, and TikTok’s UK and EU rules list Botox as not allowed. High-intent local keywords are expensive and competitive.',
+    adLandmine: 'Meta allows before-and-after images for cosmetic procedures to 18+ audiences, and since July 2026 no longer bans side-by-sides for wrinkle treatments, but still bans statements that attack how someone looks. Google treats Botox, Dysport and Xeomin as restricted prescription drug terms, and TikTok’s UK and EU rules list Botox as not allowed. High-intent local keywords are expensive and competitive.',
     proofLine: 'Drove booked aesthetics appointments under $100 while holding a 3×+ Google ROAS.',
     serviceDesc: 'Paid media, local demand capture, and booking-funnel optimization for med spas and aesthetics clinics.',
     cacDisplay: '$130–$285',
@@ -257,7 +257,7 @@ const ALL_VERTICALS: Vertical[] = [
     costDriver: 'High-intent local competition on premium keywords (Botox/filler) paired with high average order value that justifies aggressive bidding; Google intent is expensive, Meta is cheap-CPC but lower-quality.',
     faq: [
       { q: 'What is a good CAC for a med spa?', a: 'Cost per booked appointment typically runs $130–$285, with strong operators targeting under $100. Google delivers a median 3.33× ROAS on high-intent keywords; Meta’s CPCs are far cheaper but require filtering for show-rate, not raw lead volume.' },
-      { q: 'Can a med spa run before-and-after ads?', a: 'On Meta, yes: since July 2026 Meta allows before-and-after transformation images for cosmetic procedures, including dermal fillers and injectable treatments, for audiences 18 and over. TikTok restricts before-and-after imagery for aesthetic treatments in some UK and EU markets, and Google requires a visible disclaimer on testimonials that claim specific results. Show realistic results, and keep copy that attacks how someone looks out of the ad.' },
+      { q: 'Can a med spa run before-and-after ads?', a: 'On Meta, yes: before-and-after transformation images for cosmetic procedures are allowed for audiences 18 and over, and since July 2026 Meta no longer bans side-by-sides for wrinkle treatments such as Botox and dermal fillers. Elsewhere, take care: Google’s clickbait policy does not allow before-and-after images that promote significant alterations to the human body, and TikTok bars before-and-after imagery that exaggerates or may mislead. Show realistic results, and keep copy that attacks how someone looks out of the ad.' },
     ],
     sources: [
       { label: 'Pennock: med spa paid-media benchmarks', url: 'https://www.pennock.co/blog/medspa-and-aesthetics-paid-media-benchmarks-google-vs-meta' },

@@ -90,8 +90,8 @@ export const PLANS: Record<string, IndustryPlan> = {
     segment: 'Dermatology / skincare',
     timeline: [
       { when: '2025', text: 'The US telehealth market reached ~$52.8B in 2025' },
-      { when: 'Dec 31, 2025', text: 'the DEA/HHS issued a fourth extension' },
-      { when: 'Dec 31, 2026', text: 'a one-year regulatory window that could tighten overnight' },
+      { when: 'Dec 2, 2026', text: 'the DEA published its final rule on telemedicine prescribing of controlled substances' },
+      { when: 'Aug 15, 2027', text: 'after that prescribers need a DEA special registration' },
       { when: '2030', text: 'DTC subscription telehealth growing fastest at ~30% CAGR toward $9.5B by 2030' },
     ],
     steps: [
@@ -108,7 +108,7 @@ export const PLANS: Record<string, IndustryPlan> = {
       { text: 'Prescription and “Rx” language', tone: 'warn' },
       { text: 'personal-health targeting', tone: 'bad' },
       { text: 'HIPAA-adjacent claims', tone: 'bad' },
-      { text: 'Google requires LegitScript certification', tone: 'info' },
+      { text: 'Google requires LegitScript (or, in the US, Canada and the UK, NABP)', tone: 'info' },
     ],
     questions: {
       'landing-page': { kind: 'flow', stages: ['condition-specific landing page', 'matching quiz', 'low-friction first visit', 'auto-refill membership'] },
@@ -149,7 +149,7 @@ export const PLANS: Record<string, IndustryPlan> = {
     timeline: [
       { when: '2025', text: 'Hims reporting 2.4M+ subscribers in 2025' },
       { when: '2026', text: 'the FDA removed testosterone’s cardiovascular black-box warning' },
-      { when: 'Dec 31, 2026', text: 'keeps the no-prior-exam pathway open through Dec 31, 2026' },
+      { when: 'Aug 15, 2027', text: 'keeps the temporary audio-video pathway open through Aug 15, 2027' },
       { when: 'Schedule III', text: 'prescribing still legally requires a synchronous video visit' },
     ],
     steps: [
@@ -184,8 +184,8 @@ export const PLANS: Record<string, IndustryPlan> = {
     timeline: [
       { when: '2025', text: 'The peptide therapeutics market is ~$140B in 2025' },
       { when: 'YoY', text: '"cost of peptide therapy" up ~300% YoY' },
-      { when: 'April 2026', text: 'FDA pulled BPC-157/TB-500 out in April 2026' },
-      { when: 'July 2026', text: 'a July 2026 review is pending' },
+      { when: 'Oct 30, 2026', text: 'on Oct 30, 2026 HHS published a notice' },
+      { when: '503A', text: 'LegitScript says the policy does not cover 503B' },
     ],
     steps: [
       { kind: 'mix', rows: [
@@ -193,21 +193,21 @@ export const PLANS: Record<string, IndustryPlan> = {
         { name: 'practitioner/podcast influencers', icon: 'mic' },
         { name: 'email/SMS', icon: 'mail' },
         { name: 'community (Reddit, Discord)', icon: 'users' },
-        { name: 'paid social', role: 'top-of-funnel amplification only', icon: 'feed', tone: 'off' },
+        { name: 'paid social', role: 'top-of-funnel education only', icon: 'feed', tone: 'off' },
       ] },
-      { kind: 'search', queries: ['BPC-157 for tendon recovery', 'sermorelin vs CJC-1295', 'peptide therapy cost'] },
+      { kind: 'search', queries: ['how peptide therapy works', 'peptide therapy cost'] },
       { kind: 'flow', stages: [] },
-      { kind: 'stack', layers: ['auto-refill subscriptions', 'protocol/stack bundles', 'cycling reminders', 'lab-retest touchpoints'] },
+      { kind: 'stack', layers: ['prescriber check-ins before each refill', 'lab-retest reminders', 'clear sourcing and shipping updates'] },
     ],
     flags: [
-      { text: 'the same ad-policy restrictions as hormones', tone: 'warn' },
-      { text: 'FDA compounding/regulatory scrutiny', tone: 'warn' },
+      { text: 'prescription and unsafe-substance rules', tone: 'warn' },
+      { text: 'FDA scrutiny of compounding', tone: 'warn' },
       { text: 'Health claims are high-risk', tone: 'bad' },
     ],
     questions: {
       content: { kind: 'search', queries: ['what a peptide is used for in recovery', 'how two peptides compare', 'what therapy costs'] },
-      trust: { kind: 'stack', layers: ['third-party certificates of analysis', 'the 503A or 503B pharmacy', 'a licensed prescriber'] },
-      refills: { kind: 'cycle', center: 'second through tenth order', nodes: ['auto-refill subscriptions', 'protocol bundles', 'cycle reminders', 'lab retest touchpoints'] },
+      trust: { kind: 'stack', layers: ['third-party certificates of analysis', 'the state-licensed pharmacy', 'a licensed prescriber'] },
+      refills: { kind: 'cycle', center: 'continued care', nodes: ['refills the prescriber approves', 'follow-up visits', 'lab reminders', 'sourcing and shipping updates'] },
     },
     glyph: 'syringe',
   },
@@ -246,8 +246,8 @@ export const PLANS: Record<string, IndustryPlan> = {
     segment: 'Telepsychiatry & med management',
     timeline: [
       { when: '2025', text: 'The US telepsychiatry market hit ~$27.7B in 2025' },
-      { when: 'Dec 2025', text: 'the DEA/HHS issued a fourth extension' },
-      { when: 'Dec 31, 2026', text: 'legal without an in-person visit through Dec 31, 2026' },
+      { when: 'Dec 2, 2026', text: 'the DEA published its final telemedicine rule' },
+      { when: 'Aug 15, 2027', text: 'stays in effect through Aug 15, 2027' },
       { when: '2030', text: 'projected to reach $64.5B by 2030' },
     ],
     steps: [

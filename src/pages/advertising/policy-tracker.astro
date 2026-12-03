@@ -1,0 +1,176 @@
+---
+// /advertising/policy-tracker/: every dated 2026 change to the ad rules health brands run under
+// (src/data/policy-changes.json), newest first, each with its primary source. The page, its CSV
+// (policy-tracker.csv.ts) and its Dataset JSON-LD all read that one file. To add a change: open the
+// primary source, add an entry with the day it was opened, and bump `updated` in src/data/pages.json.
+// Companies named in FDA letters are left out of the text on purpose; the source link carries them.
+import FamilyPage from '../../family/FamilyPage.astro';
+import Win from '../../family/graphics/Win.astro';
+import Chip from '../../family/graphics/Chip.astro';
+import Pill from '../../family/graphics/Pill.astro';
+import Ic from '../../family/graphics/Ic.astro';
+import { fmtDay } from '../../components/adv/status';
+import { PLATFORM_ICON, esc } from '../../family/adrules/status';
+import { updatedLabel } from '../../family/dates';
+import { siteBase } from '../../lib/site';
+import { pageDate, isLive } from '../../lib/live';
+import { breadcrumb, faqPage } from '../../lib/schema';
+import { ogImageFor } from '../../lib/og';
+import changes from '../../data/policy-changes.json';
+import type { Platform } from '../../data/adPolicies';
+import type { Tone } from '../../family/graphics/types';
+import '../../styles/family/adrules.css';
+import '../../styles/family/policy-tracker.css';
+
+interface Change {
+  id: string; date: string; dateNote?: string; platform: string; verticals: string[];
+  kind: 'opened' | 'restricted' | 'clarified' | 'enforcement';
+  title: string; what: string; means: string;
+  source: { title: string; url: string; accessed: string }; related: string[];
+}
+const list = changes as Change[];
+const SITE = siteBase(Astro.site);
+const path = '/advertising/policy-tracker/';
+const KIND: Record<Change['kind'], { label: string; tone: Tone }> = {
+  opened: { label: 'Opened up', tone: 'ok' },
+  restricted: { label: 'Restricted', tone: 'bad' },
+  clarified: { label: 'Clarified', tone: 'n' },
+  enforcement: { label: 'Enforcement', tone: 'warn' },
+};
+const icon = (p: string) => PLATFORM_ICON[p as Platform] ?? 'shield';
+const order = ['Meta', 'Google', 'TikTok', 'FDA', 'DEA', 'LegitScript'];
+const platforms = order.filter((p) => list.some((c) => c.platform === p));
+const count = (p: string) => list.filter((c) => c.platform === p).length;
+const months = [...new Set(list.map((c) => c.date.slice(0, 7)))];
+const verticals = [...new Set(list.flatMap((c) => c.verticals))];
+const latest = list[0];
+const updated = updatedLabel(path);
+
+const title = 'Health Ad Policy Tracker 2026: Meta, Google, TikTok';
+const description = `Every dated 2026 change to Meta, Google and TikTok ad rules for GLP-1, telehealth, TRT, peptides, supplements and med spas, with the primary source for each.`;
+const summary = `${list.length} dated changes in 2026 so far affect what health brands can advertise: ${platforms.map((p) => `${count(p)} from ${p}`).join(', ').replace(/, ([^,]*)$/, ' and $1')}. The latest is from ${fmtDay(latest.date)}: ${latest.title}. Every entry links the platform’s or agency’s own page.`;
+const faqs = [
+  { q: 'What changed in Meta’s health ad policy in 2026?', a: 'In July 2026 Meta rewrote its Health and Wellness standard. It deleted its bans on side-by-side comparisons for weight loss and for wrinkle treatments, replaced its negative self-perception wording with a ban on statements that attack appearance, and added a list of diseases ads cannot claim to cure.' },
+  { q: 'What changed in Google’s telehealth ad rules in 2026?', a: 'Google opened prescription drug services to certified telemedicine providers in New Zealand in April and Spain from August. In November it began accepting NABP accreditation, as an alternative to LegitScript, for telemedicine in the US, Canada and the UK. Google’s own certification is still required on top.' },
+  { q: 'What changed in TikTok’s health ad policy in 2026?', a: 'TikTok opened cosmetic surgery ads in the US and Canada in March with a sales representative’s permission, tightened weight and body image claims worldwide in May, and listed weight management supplements for more markets, including the US and Canada, in July. Its policy page carries a September 2026 label.' },
+  { q: 'How are entries chosen and checked?', a: 'An entry is added only when a primary source (the platform’s policy or change log, the FDA, the Federal Register or LegitScript) supports both the change and its date. The day we opened the source is shown on each entry. Dates given as a month are as precise as the source allows.' },
+];
+const schema = [
+  breadcrumb(SITE, [{ label: 'Home', href: '/' }, { label: 'Ad compliance', href: '/advertising/' }, { label: 'Policy tracker', href: path }]),
+  {
+    '@type': 'Dataset',
+    '@id': `${SITE}${path}#dataset`,
+    name: 'Health ad policy changes, 2026',
+    description: 'Dated changes to Meta, Google and TikTok ad policies, and FDA, DEA and LegitScript actions, that affect advertising for health, telehealth, GLP-1, TRT, peptide, supplement and med spa brands. Each record has the platform, date, what changed, what it means and the primary source.',
+    url: `${SITE}${path}`,
+    creator: { '@id': `${SITE}/#org` },
+    publisher: { '@id': `${SITE}/#org` },
+    isAccessibleForFree: true,
+    temporalCoverage: `${list.at(-1)!.date}/${latest.date}`,
+    dateModified: pageDate(path),
+    keywords: ['health ad policy', 'GLP-1 advertising', 'telehealth advertising', 'Meta ad policy', 'Google Ads healthcare policy', 'TikTok ad policy'],
+    distribution: [{ '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${SITE}${path.slice(0, -1)}.csv` }],
+  },
+  faqPage(faqs),
+];
+const data = {
+  seoTitle: title,
+  metaDescription: description,
+  ogImage: ogImageFor(path),
+  h1: 'Health ad policy tracker',
+  summary: esc(summary),
+  summaryLabel: 'In short',
+  lede: 'Built for founders and media buyers in regulated categories. Use it before a launch, then open the matching rule sheet. It records what the sources say; it is not legal advice.',
+  faqs: faqs.map((f) => ({ q: f.q, a: esc(f.a) })),
+  related: [{ heading: 'Rule sheets and guides', links: [
+    { href: '/advertising/', label: 'Ad rules by platform and vertical' },
+    { href: '/blog/legitscript-certification-telehealth-guide/', label: 'LegitScript certification guide' },
+    { href: '/blog/glp1-advertising-compliance-2026/', label: 'GLP-1 advertising compliance' },
+    { href: '/zero-ban-protocol/', label: 'The Zero-Ban Protocol checklist' },
+  ] }],
+  ctaHeading: 'Not sure which change hits your ads?',
+  ctaText: 'Bring your live ads and landing page to a free 30-minute call. We read them against the current rules for your vertical and platforms and tell you what to change first.',
+};
+const monthName = (m: string) => fmtDay(m);
+const LABEL: Record<string, string> = { '/advertising/': 'Ad rules' };
+const relLabel = (href: string) => LABEL[href] ?? href.split('/').filter(Boolean).at(-1)!.replace(/-/g, ' ').replace(/\bglp 1\b/, 'GLP-1').replace(/\btrt\b/, 'TRT').replace(/\bon meta\b/, 'on Meta').replace(/\bon google\b/, 'on Google').replace(/\bon tiktok\b/, 'on TikTok');
+---
+<FamilyPage
+  path={path}
+  data={data}
+  crumbs={[{ label: 'Home', href: '/' }, { label: 'Ad compliance', href: '/advertising/' }, { label: 'Policy tracker' }]}
+  eyebrow="AD COMPLIANCE · 2026"
+  schema={schema}
+  byline={[{ text: 'AdBoost Health', icon: 'org', href: '/about/' }, ...(updated ? [{ text: `Updated ${updated}`, icon: 'date' as const }] : []), { text: 'Primary sources only', icon: 'check' }]}
+  toc={[...months.map((m) => ({ id: `m-${m}`, label: monthName(m) })), { id: 'faq', label: 'Frequently asked questions' }]}
+>
+  <div slot="hero" class="pt-hero" aria-hidden="true">
+    <Win name="Policy changes" pill={{ text: '2026', tone: 'b' }}>
+      <ul class="pt-feed">
+        {list.slice(0, 5).map((c, i) => (
+          <li style={`--i:${i}`}>
+            <span class:list={['ui-ic', i % 3 === 1 ? 'b' : i % 3 === 2 ? 'c' : '']}><Ic name={icon(c.platform)} /></span>
+            <span class="pt-feed-t"><b>{c.platform}</b><small>{fmtDay(c.date)}</small></span>
+            <Pill text={KIND[c.kind].label} tone={KIND[c.kind].tone} />
+          </li>
+        ))}
+      </ul>
+    </Win>
+    <Chip title="Primary sources only" label="Every entry" icon="check" tone="g" style="right:-20px;bottom:-34px" />
+  </div>
+
+  <p class="pt-get"><a class="pt-csv" href="/advertising/policy-tracker.csv" download>Download the data (CSV)</a> <span>Free to cite with a link to this page.</span></p>
+
+  <form class="pt-filter" aria-label="Filter changes" hidden>
+    <label>Platform <select name="platform"><option value="">All</option>{platforms.map((p) => <option>{p}</option>)}</select></label>
+    <label>Vertical <select name="vertical"><option value="">All</option>{verticals.map((v) => <option>{v}</option>)}</select></label>
+    <span class="pt-n" role="status" aria-live="polite"></span>
+  </form>
+
+  {months.map((m) => (
+    <section class="pt-month" data-month>
+      <div class="pg-prose"><h2 id={`m-${m}`}>{monthName(m)}</h2></div>
+      <ol class="pt-list">
+        {list.filter((c) => c.date.startsWith(m)).map((c) => (
+          <li class="pt-item" id={c.id} data-platform={c.platform} data-verticals={c.verticals.join('|')}>
+            <p class="pt-top"><span class="pt-pl"><Ic name={icon(c.platform)} />{c.platform}</span><time datetime={c.date}>{fmtDay(c.date)}</time><Pill text={KIND[c.kind].label} tone={KIND[c.kind].tone} /></p>
+            <h3>{c.title}</h3>
+            <p>{c.what}</p>
+            <p class="pt-means"><b>What to do:</b> {c.means}</p>
+            <p class="pt-meta">
+              <a href={c.source.url} target="_blank" rel="noopener">{c.source.title}</a>
+              <span>Source opened {fmtDay(c.source.accessed)}</span>
+              {c.related.filter((r) => isLive(r)).slice(0, 3).map((r) => <a href={r}>{relLabel(r)}</a>)}
+            </p>
+            <p class="pt-tags">{c.verticals.map((v) => <span>{v}</span>)}</p>
+          </li>
+        ))}
+      </ol>
+    </section>
+  ))}
+</FamilyPage>
+
+<script>
+  // Filters are an enhancement: without JavaScript every entry is on the page.
+  const form = document.querySelector<HTMLFormElement>('.pt-filter');
+  if (form) {
+    form.hidden = false;
+    const items = [...document.querySelectorAll<HTMLElement>('.pt-item')];
+    const n = form.querySelector('.pt-n')!;
+    const apply = () => {
+      const p = (form.elements.namedItem('platform') as HTMLSelectElement).value;
+      const v = (form.elements.namedItem('vertical') as HTMLSelectElement).value;
+      let shown = 0;
+      for (const el of items) {
+        const on = (!p || el.dataset.platform === p) && (!v || el.dataset.verticals!.split('|').includes(v));
+        el.hidden = !on;
+        if (on) shown++;
+      }
+      for (const s of document.querySelectorAll<HTMLElement>('[data-month]')) s.hidden = ![...s.querySelectorAll<HTMLElement>('.pt-item')].some((el) => !el.hidden);
+      n.textContent = `${shown} of ${items.length} changes`;
+    };
+    form.addEventListener('change', apply);
+    form.addEventListener('submit', (e) => e.preventDefault());
+    apply();
+  }
+</script>
