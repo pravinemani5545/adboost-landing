@@ -69,6 +69,8 @@ The questions every health brand should ask any agency are on our [generalist DT
 4. **Ask how they'd use TikTok, if at all.** TikTok's policies don't name telehealth, and its prescription rules vary by market ([TikTok's rules by vertical](/blog/tiktok-ads-health-brands/#policy-at-a-glance)).
 5. **Ask which CAC they report.** A consult is not a paying patient, so ask whether the CAC they quote stops at the consult or at the first paid prescription or membership.
 
+If you are still picking the software your clinic runs on, settle that first: intake, checkout and prescribing decide which funnels any agency can build. Our guide on [how to choose a telehealth platform](/blog/choose-telehealth-platform-2026/) compares the options.
+
 ### When does building in-house make sense instead?
 
 Once you're at real scale and want acquisition as a permanent core competency, an in-house team can make sense, as long as you can hire for paid media, creative and health ad policy at the same time. Many brands use a specialist agency to set the foundation their in-house team later inherits; the trade-offs are on our [in-house growth team comparison](/compare/in-house-growth-team-alternative/), and full-service options are weighed on our [full-service healthcare agency comparison](/compare/full-service-healthcare-agency-alternative/).

@@ -11,6 +11,8 @@ export function organizationNode(base: string) {
     '@id': ORG_ID(base),
     name: 'AdBoost Health',
     url: `${base}/`,
+    // AdBoost, the company: emitted on the home page of www.adboost.media (adboost-media src/lib/schema.ts).
+    parentOrganization: { '@type': 'Organization', '@id': 'https://www.adboost.media/#adboost', name: 'AdBoost', url: 'https://www.adboost.media/' },
     logo: { '@type': 'ImageObject', url: `${base}/logos/adboost-mark.png`, width: 332, height: 379 },
     email: 'hello@adboost.health',
     description: 'Growth marketing built exclusively for health, telehealth, GLP-1, supplement & wellness brands.',

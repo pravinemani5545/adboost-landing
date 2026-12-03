@@ -110,7 +110,7 @@ The mistake we see most: brands treat certification as something to figure out *
 
 1. **Start LegitScript before you build anything else.** It's the long pole in the tent.
 2. **While it's in process, run compliant education and brand-awareness ads** that don't name a drug or promote prescribing, so you're building audiences and pixels the whole time.
-3. **Get your provider network and state licensing squared away in parallel.** You can only treat patients where you have a licensed provider.
+3. **Get your provider network and state licensing squared away in parallel.** You can only treat patients where you have a licensed provider. The software you run on matters here too: [how to choose a telehealth platform](/blog/choose-telehealth-platform-2026/) covers the compliance and state-coverage questions to ask each vendor.
 4. **Then complete each platform's own step** (Google's certification, Meta's authorization) and flip on the Rx campaigns.
 
 Done this way, certification runs in the background instead of blocking your launch.
