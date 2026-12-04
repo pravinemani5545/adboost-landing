@@ -55,6 +55,7 @@ const faqs = [
   { q: 'What changed in TikTok’s health ad policy in 2026?', a: 'TikTok opened cosmetic surgery ads in the US and Canada in March with a sales representative’s permission, tightened weight and body image claims worldwide in May, and listed weight management supplements for more markets, including the US and Canada, in July. Its policy page carries a September 2026 label.' },
   { q: 'How are entries chosen and checked?', a: 'An entry is added only when a primary source (the platform’s policy or change log, the FDA, the Federal Register or LegitScript) supports both the change and its date. The day we opened the source is shown on each entry. Dates given as a month are as precise as the source allows.' },
 ];
+const ORG = { '@type': 'Organization', '@id': `${SITE}/#org`, name: 'AdBoost Health', url: `${SITE}/` };
 const schema = [
   breadcrumb(SITE, [{ label: 'Home', href: '/' }, { label: 'Ad compliance', href: '/advertising/' }, { label: 'Policy tracker', href: path }]),
   {
@@ -63,8 +64,11 @@ const schema = [
     name: 'Health ad policy changes, 2026',
     description: 'Dated changes to Meta, Google and TikTok ad policies, and FDA, DEA and LegitScript actions, that affect advertising for health, telehealth, GLP-1, TRT, peptide, supplement and med spa brands. Each record has the platform, date, what changed, what it means and the primary source.',
     url: `${SITE}${path}`,
-    creator: { '@id': `${SITE}/#org` },
-    publisher: { '@id': `${SITE}/#org` },
+    // Google's Dataset check wants creator and publisher as typed, named nodes (a bare @id reference fails).
+    creator: ORG,
+    publisher: ORG,
+    // The site's own terms: brief excerpts with attribution and a link. Not a new grant of rights.
+    license: `${SITE}/terms/`,
     isAccessibleForFree: true,
     temporalCoverage: `${list.at(-1)!.date}/${latest.date}`,
     dateModified: pageDate(path),
