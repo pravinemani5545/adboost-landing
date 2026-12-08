@@ -29,10 +29,16 @@ export function attribution(): Record<string, unknown> {
     const v = qs.get(k);
     if (v) utm[k] = v;
   }
-  let first: { landing?: string; channel?: string } = {};
+  let first: { landing?: string; channel?: string; campaign?: string | null; content?: string | null } = {};
   try {
     first = JSON.parse(store('local', 'ab_ft_health') || '{}');
   } catch {}
+  // No utm tags on this page: keep the campaign and link the visitor first arrived on (the tracker stores
+  // them with the first touch), so a signup later in the visit is still credited to the video.
+  if (!Object.keys(utm).length) {
+    if (first.campaign) utm.utm_campaign = first.campaign;
+    if (first.content) utm.utm_content = first.content;
+  }
   return {
     page: location.pathname,
     referrer: document.referrer || null,
