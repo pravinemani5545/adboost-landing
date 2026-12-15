@@ -128,7 +128,7 @@ const ALL_AD_POLICIES: AdPolicy[] = [
     seoTitle: `GLP-1 Ads on Meta: ${Y} Policy, LegitScript & Bans`,
     metaDescription: `You can advertise GLP-1 on Meta, but naming semaglutide or tirzepatide needs LegitScript plus Meta authorization. The ${Y} rules, banned creative and fixes.`,
     h1: `Advertising GLP-1 on Meta: ${Y} rules, restrictions & what gets you banned`,
-    answer: 'Naming a prescription GLP-1 such as semaglutide, tirzepatide, Wegovy or Zepbound in a Meta ad requires active LegitScript certification, Meta authorization, US, Canada or New Zealand targeting and an 18+ audience. Ads that promote a weight-loss program or telehealth service generally need no authorization, but still target 18+ and cannot attack anyone’s appearance.',
+    answer: 'You can advertise GLP-1 on Meta, but naming semaglutide or tirzepatide needs LegitScript plus Meta authorization. Naming a prescription GLP-1 such as semaglutide, tirzepatide, Wegovy or Zepbound in a Meta ad requires active LegitScript certification, Meta authorization, US, Canada or New Zealand targeting and an 18+ audience. Ads that promote a weight-loss program or telehealth service generally need no authorization, but still target 18+ and cannot attack anyone’s appearance.',
     changeNotes: [
       { kind: 'changed', date: D1, text: 'What changed in July 2026: Meta removed its ban on side-by-side weight-loss comparisons. Prescription GLP-1 ads still follow the Drugs and Pharmaceuticals rules, which say nothing about imagery; we still advise against transformation imagery for Rx weight loss (our recommendation, not Meta’s rule).', sources: [{ label: 'Meta Health and Wellness standard, change log', url: MHW }] },
     ],

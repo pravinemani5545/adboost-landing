@@ -74,6 +74,7 @@ const checked = fmtDay(hub.checkedOn);
 const DARK = new Set(['suspension']);
 const TINT = new Set(['not-said', 'claims']);
 const byline = [
+  { text: 'Published by AdBoost Health', icon: 'org' as const },
   { text: `Rules checked against ${hub.platform}’s live policy on ${checked}`, icon: 'check' as const },
   { text: `Updated ${fmtDay(updated)}`, icon: 'date' as const },
 ];
