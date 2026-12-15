@@ -2,6 +2,15 @@
 // All take an absolute `base` (from siteBase(Astro.site)).
 
 const ORG_ID = (base: string) => `${base}/#org`;
+// The organisation named in place, as the blog template's publisher is: a page read on its own
+// gets no name or logo from a bare @id.
+const orgInline = (base: string) => ({
+  '@type': 'Organization',
+  '@id': ORG_ID(base),
+  name: 'AdBoost Health',
+  url: `${base}/`,
+  logo: { '@type': 'ImageObject', url: `${base}/logos/adboost-mark.png` },
+});
 
 export function organizationNode(base: string) {
   return {
@@ -102,12 +111,12 @@ export function articleNode(base: string, opts: {
     dateModified: opts.dateModified ?? opts.datePublished,
     // authorIsOrg: YMYL policy pages with no approved visible byline credit the
     // Organization, not a hidden Person (health plan O1, N2, N3).
-    author: opts.authorIsOrg ? { '@id': ORG_ID(base) } : {
+    author: opts.authorIsOrg ? orgInline(base) : {
       '@type': 'Person',
       name: opts.author ?? 'Amir Salihovic',
       ...(opts.authorPath ? { url: `${base}${opts.authorPath}` } : {}),
     },
-    publisher: { '@id': ORG_ID(base) },
+    publisher: orgInline(base),
     ...(opts.image ? { image: opts.image.startsWith('http') ? opts.image : `${base}${opts.image}` } : {}),
   };
 }
