@@ -93,9 +93,9 @@ const verticalBlog = VERTICAL_BLOG[v.slug] ?? { href: '/blog/health-ad-creative-
 // "Comparing agencies?" line in the answer box (health plan O10). Shown only once
 // the post is published, so the supplements line appears with its post.
 const VERTICAL_LISTICLE: Record<string, { href: string; lead: string; anchor: string }> = {
-  'glp-1-weight-loss': { href: '/blog/best-glp1-marketing-agencies-2026/', lead: 'Comparing agencies? Read', anchor: 'how to choose a GLP-1 marketing agency' },
-  'telehealth': { href: '/blog/best-telehealth-marketing-agencies-2026/', lead: 'Comparing agencies? Read', anchor: 'how to choose a telehealth marketing agency' },
-  'supplements-dtc': { href: '/blog/best-supplement-marketing-agencies/', lead: 'Comparing agencies? See', anchor: 'our list of supplement marketing agencies' },
+  'glp-1-weight-loss': { href: '/blog/best-glp1-marketing-agencies-2026/', lead: 'Comparing agencies? Read', anchor: 'our comparison of GLP-1 marketing agencies' },
+  'telehealth': { href: '/blog/best-telehealth-marketing-agencies-2026/', lead: 'Comparing agencies? Read', anchor: 'our comparison of telehealth marketing agencies' },
+  'supplements-dtc': { href: '/blog/best-supplement-marketing-agencies/', lead: 'Comparing agencies? See', anchor: 'our comparison of supplement marketing agencies' },
 };
 const listicleEntry = VERTICAL_LISTICLE[v.slug];
 const listicle = listicleEntry && publishedPaths.has(listicleEntry.href) ? listicleEntry : undefined;
